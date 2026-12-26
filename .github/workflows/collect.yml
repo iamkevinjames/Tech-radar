@@ -11,6 +11,16 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     steps:
+      - name: Send test alert
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          TOPIC: ${{ secrets.EXPO_PUSH_TOKEN }}
+        run: |
+          case "$TOPIC" in
+            ntfy:?*) ;;
+            *) echo "::error::The EXPO_PUSH_TOKEN secret is empty or does not start with ntfy:"; exit 1 ;;
+          esac
+          curl -fsS -o /dev/null -H "Title: Tech Radar" -d "Test alert: notifications work" "https://ntfy.sh/${TOPIC#ntfy:}"
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
