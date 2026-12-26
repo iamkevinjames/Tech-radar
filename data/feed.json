@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-26T20:42:10.025Z",
+ "updatedAt": "2026-12-26T21:12:11.274Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/|It’s a tough time for influencers",
+   "title": "It’s a tough time for influencers",
+   "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+   "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+   "published": "2026-12-26T20:56:38.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/|Study finds AI chatbots abandon safe medical advice when users push back",
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -4389,17 +4400,6 @@
    "source": "GitHub Advisories",
    "category": "languages",
    "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/index/preserving-human-understanding|Preserving human understanding in the age of superintelligence",
-   "title": "Preserving human understanding in the age of superintelligence",
-   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "published": "2026-12-14T12:00:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
-   "kind": "feature",
    "critical": false
   }
  ]
