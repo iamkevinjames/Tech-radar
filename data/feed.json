@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-26T18:15:40.470Z",
+ "updatedAt": "2026-12-26T18:41:57.778Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/|Study finds AI chatbots abandon safe medical advice when users push back",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "published": "2026-12-26T18:25:12.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/|The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
@@ -4388,17 +4399,6 @@
    "published": "2026-12-14T12:00:00.000Z",
    "source": "OpenAI",
    "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://blog.python.org/2026/12/abi3t/|Stable ABI for Free-Threaded Builds",
-   "title": "Stable ABI for Free-Threaded Builds",
-   "summary": "",
-   "url": "https://blog.python.org/2026/12/abi3t/",
-   "published": "2026-12-14T00:00:00.000Z",
-   "source": "Python",
-   "category": "languages",
    "kind": "feature",
    "critical": false
   }
