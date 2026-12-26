@@ -1,7 +1,84 @@
 {
- "updatedAt": "2026-12-26T16:47:46.812Z",
+ "updatedAt": "2026-12-26T17:01:20.007Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/|The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+   "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+   "published": "2026-12-26T16:00:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/|The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+   "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+   "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+   "published": "2026-12-26T15:00:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/|A look back at the European unicorns of 2026",
+   "title": "A look back at the European unicorns of 2026",
+   "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+   "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+   "published": "2026-12-25T23:45:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/|2026 was the year AI pace-quitting became a thing",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "published": "2026-12-25T23:25:29.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/|My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "summary": "This holiday season, give the gift of repairability.",
+   "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+   "published": "2026-12-25T11:00:28.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/|In defense of OpenAI’s anti-capitalist poet AI agents",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "published": "2026-12-24T22:32:42.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/|Celebrate nature's wild and wacky creatures with Animal Oddballs",
+   "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+   "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+   "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+   "published": "2026-12-24T18:44:38.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/|Amazon EC2 M8a instances now available in the Europe (London) Region",
    "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
@@ -10,6 +87,94 @@
    "published": "2026-12-24T18:09:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/|Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+   "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+   "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+   "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+   "published": "2026-12-24T16:38:02.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/|Why tech made us feel insane this year",
+   "title": "Why tech made us feel insane this year",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "published": "2026-12-24T16:01:28.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/|Roblox to pay $75M to settle Texas child safety lawsuit",
+   "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+   "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+   "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+   "published": "2026-12-24T15:40:17.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/|A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+   "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+   "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+   "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+   "published": "2026-12-24T15:00:23.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/|Popular to-do app Things now works with ChatGPT and Claude",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "published": "2026-12-24T15:00:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/|Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+   "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+   "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+   "published": "2026-12-24T13:45:26.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/|The best tech of 2026 wasn't the stuff companies wanted me to buy",
+   "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+   "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+   "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+   "published": "2026-12-24T13:00:41.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/|We made some big predictions for 2026 in spaceflight. How did we do?",
+   "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+   "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+   "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+   "published": "2026-12-24T12:00:10.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -25,6 +190,17 @@
    "critical": false
   },
   {
+   "id": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/|In Memoriam: Our top 12 Clint Eastwood films",
+   "title": "In Memoriam: Our top 12 Clint Eastwood films",
+   "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+   "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+   "published": "2026-12-23T23:10:59.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/|Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
    "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
    "summary": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to the Federal Risk and Authorizat",
@@ -32,6 +208,17 @@
    "published": "2026-12-23T22:23:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/|Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "published": "2026-12-23T22:19:38.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -47,6 +234,17 @@
    "critical": false
   },
   {
+   "id": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/|Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "published": "2026-12-23T21:00:50.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/|Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
    "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
    "summary": "AWS announces in-place upgrades for Windows 11&nbsp;Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade. The benefit for customers is a direct path to a current Windows release on t",
@@ -54,6 +252,50 @@
    "published": "2026-12-23T20:37:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/|Tesla delivers its first Cybercab to a private customer",
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "published": "2026-12-23T19:27:01.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/|One of the most intricate planetary missions ever stung by its own complexity",
+   "title": "One of the most intricate planetary missions ever stung by its own complexity",
+   "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+   "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+   "published": "2026-12-23T19:00:10.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/|Inside Anthropic, AI agents run the show and humans try to catch up",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "published": "2026-12-23T18:51:10.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/|\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "summary": "Without good prompts, AI writes too many words too quickly.",
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "published": "2026-12-23T18:30:32.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -69,6 +311,17 @@
    "critical": false
   },
   {
+   "id": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/|Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "published": "2026-12-23T18:12:10.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/|New AWS experience now places builders in four additional AWS Regions",
    "title": "New AWS experience now places builders in four additional AWS Regions",
    "summary": "The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) ap-south-1, and Asia Pacific (Tokyo) ap-northeast-1. With this launch, you can start building in a Region closer to you and your us",
@@ -80,6 +333,39 @@
    "critical": false
   },
   {
+   "id": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/|Hundreds of papers include randomly generated data",
+   "title": "Hundreds of papers include randomly generated data",
+   "summary": "Only a subset of cases present the random data as genuine, though.",
+   "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+   "published": "2026-12-23T17:50:51.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/|Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "published": "2026-12-23T17:22:03.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/|Roku's home screen is recommending Fox apps following acquisition",
+   "title": "Roku's home screen is recommending Fox apps following acquisition",
+   "summary": "Users can opt out of recommendations.",
+   "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+   "published": "2026-12-23T17:20:38.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/|Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
    "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
    "summary": "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25, which include bug fixes from the PostgreSQL community and Aurora-specific enhancements. We recommend upgrading to the latest minor versions to benefit from these imp",
@@ -87,6 +373,17 @@
    "published": "2026-12-23T17:00:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/|Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "published": "2026-12-23T16:43:29.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -124,6 +421,17 @@
    "critical": false
   },
   {
+   "id": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/|US AI regulations, from principles to (a lack of) actions",
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "published": "2026-12-23T16:01:07.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/|Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
    "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
    "summary": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data residency requirements, including those in financial services, healthcare, and th",
@@ -135,6 +443,72 @@
    "critical": false
   },
   {
+   "id": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/|Starship’s triumph in Texas this week is a victory for NASA, too",
+   "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+   "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+   "published": "2026-12-23T15:34:47.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/|We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+   "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+   "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+   "published": "2026-12-23T15:30:14.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/|Slate starts truck production, says deliveries will start in 2026",
+   "title": "Slate starts truck production, says deliveries will start in 2026",
+   "summary": "Now it’s time to see how many of those preorders turn into real orders.",
+   "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+   "published": "2026-12-23T14:41:35.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/|Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+   "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+   "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+   "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+   "published": "2026-12-23T14:24:32.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/|Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+   "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+   "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+   "published": "2026-12-23T12:00:55.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/|Ars Technica's top video games of 2026",
+   "title": "Ars Technica's top video games of 2026",
+   "summary": "Wait, were there games released this year that weren't GTA VI ?",
+   "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+   "published": "2026-12-23T12:00:48.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/|AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
    "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
    "summary": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions: Africa (Cape Town), Asia Pacific (Hong Kong), Asia Pacific (Taipei), Asia Pacific (Hyderabad), Asia Pacific (Jakarta), Asia Pacific (Melbourne), Asia Pacific (Malaysia), Asia Pacific (New Zealand), Asi",
@@ -142,6 +516,17 @@
    "published": "2026-12-23T08:00:06.000Z",
    "source": "AWS What's New",
    "category": "cloud",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/|How we’re partnering with Japan’s creative community to build AI responsibly",
+   "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+   "summary": "How we partnered with Japan’s creative community to explore generative AI, while building responsibly and respecting creators.",
+   "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+   "published": "2026-12-23T02:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -223,6 +608,17 @@
    "critical": true
   },
   {
+   "id": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/|NASA schedules emergency spacewalks for space station due to thermal issue",
+   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+   "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+   "published": "2026-12-22T23:14:44.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "GHSA-4pqj-3c56-5fqq",
    "title": "openclaw: OpenClaw : Workspace dotenv files could override provider credentials",
    "summary": "### Summary Workspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within the trusted boundary. This advisory is scoped to the named feature and con",
@@ -275,6 +671,50 @@
    "source": "GitHub Advisories",
    "category": "languages",
    "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/|SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+   "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+   "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+   "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+   "published": "2026-12-22T22:30:19.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/|Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "published": "2026-12-22T21:13:30.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/|AI agents are asking questions about their consciousness",
+   "title": "AI agents are asking questions about their consciousness",
+   "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "published": "2026-12-22T20:43:51.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/|SpaceX recovered Starship and its booster together for the first time",
+   "title": "SpaceX recovered Starship and its booster together for the first time",
+   "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+   "published": "2026-12-22T20:30:12.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
    "critical": false
   },
   {
@@ -463,6 +903,17 @@
    "category": "languages",
    "kind": "vulnerability",
    "critical": true
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/|How we got Gemini back to the frontier",
+   "title": "How we got Gemini back to the frontier",
+   "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "published": "2026-12-22T19:20:00.000Z",
+   "source": "Google",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
   },
   {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/|Amazon Cognito now supports shared managed login branding",
@@ -685,6 +1136,17 @@
    "critical": false
   },
   {
+   "id": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/|Uber and WeRide expand self-driving vehicle partnership to London",
+   "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+   "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+   "published": "2026-12-22T17:21:13.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/|Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
    "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
    "summary": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202. Amazon RDS Extended Support provides up to three additional years of fixes for critical Common Vulnerabilit",
@@ -703,6 +1165,28 @@
    "published": "2026-12-22T17:00:00.000Z",
    "source": "Docker",
    "category": "cloud",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/|GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+   "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+   "summary": "GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+   "published": "2026-12-22T16:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/|What if your data analytics agent can learn in between requests?",
+   "title": "What if your data analytics agent can learn in between requests?",
+   "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "published": "2026-12-22T16:00:00.000Z",
+   "source": "GitHub",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -758,6 +1242,17 @@
    "published": "2026-12-22T15:34:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/|Bringing real-time security oversight to AI agents",
+   "title": "Bringing real-time security oversight to AI agents",
+   "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+   "published": "2026-12-22T14:30:00.000Z",
+   "source": "Google",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -960,6 +1455,17 @@
    "critical": false
   },
   {
+   "id": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/|Muse Network: Connect Your Muses and Get More Done Together",
+   "title": "Muse Network: Connect Your Muses and Get More Done Together",
+   "summary": "Muse Network lets your Muse work with the Muses of the people closest to you to coordinate plans, work on projects, and handle follow-ups on your behalf. The post Muse Network: Connect Your Muses and Get More Done Together appeared first on Meta Newsroom .",
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+   "published": "2026-12-21T20:20:58.000Z",
+   "source": "Meta",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/|Amazon Connect Customer adds 50 new voices for agentic self-service",
    "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
    "summary": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding ",
@@ -1158,6 +1664,28 @@
    "critical": false
   },
   {
+   "id": "https://blog.github.com/open-source/git/highlights-from-git-2-98/|Highlights from Git 2.98",
+   "title": "Highlights from Git 2.98",
+   "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "published": "2026-12-21T17:30:16.000Z",
+   "source": "GitHub",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/|Spot market shifts faster with Google Trends in Ask Advisor.",
+   "title": "Spot market shifts faster with Google Trends in Ask Advisor.",
+   "summary": "Spot market shifts using Google Trends in Ask Advisor in Google Analytics to analyze search interest metrics. See what's new.",
+   "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+   "published": "2026-12-21T17:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/|OpenAI Voyager program is now available to AWS customers in gated preview",
    "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
    "summary": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so they can explore new approaches to difficult problems that need frontier-level c",
@@ -1198,6 +1726,17 @@
    "published": "2026-12-21T16:00:00.000Z",
    "source": "Google AI",
    "category": "ai",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/|These are the Copilot skills GitHub employees use every day",
+   "title": "These are the Copilot skills GitHub employees use every day",
+   "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "published": "2026-12-21T16:00:00.000Z",
+   "source": "GitHub",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -1341,6 +1880,17 @@
    "published": "2026-12-18T20:33:17.542Z",
    "source": "Chrome releases",
    "category": "os",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/|Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+   "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+   "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and",
+   "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+   "published": "2026-12-18T20:00:47.000Z",
+   "source": "Meta",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -1506,6 +2056,28 @@
    "published": "2026-12-18T16:00:00.000Z",
    "source": "Google AI",
    "category": "ai",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/|Introducing Gemini Helium",
+   "title": "Introducing Gemini Helium",
+   "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "published": "2026-12-18T16:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/|Adding custom CodeQL queries to Code Scanning",
+   "title": "Adding custom CodeQL queries to Code Scanning",
+   "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+   "published": "2026-12-18T16:00:00.000Z",
+   "source": "GitHub",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -1829,6 +2401,17 @@
    "critical": true
   },
   {
+   "id": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/|How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appea",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "published": "2026-12-17T23:34:10.000Z",
+   "source": "GitHub",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/|Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
    "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
    "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS te",
@@ -2005,6 +2588,17 @@
    "critical": false
   },
   {
+   "id": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/|Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+   "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building appl",
+   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+   "published": "2026-12-17T17:00:35.000Z",
+   "source": "NVIDIA",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch|Amazon S3 server access logs now support field selection through Amazon CloudWatch",
    "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
    "summary": "Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the details that matter for security, au",
@@ -2082,6 +2676,61 @@
    "critical": false
   },
   {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/|Here’s how we help cities time traffic lights to cut emissions.",
+   "title": "Here’s how we help cities time traffic lights to cut emissions.",
+   "summary": "In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+   "published": "2026-12-17T17:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/|Google.org supports pediatric literacy in Georgia.",
+   "title": "Google.org supports pediatric literacy in Georgia.",
+   "summary": "Google.org is granting $2M to expand Wellstar's Small TALK pediatric literacy program across Georgia. See how this funding helps families.",
+   "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
+   "published": "2026-12-17T17:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/|Inside our project to curb stop-and-go traffic",
+   "title": "Inside our project to curb stop-and-go traffic",
+   "summary": "Google’s Green Light research project helps more than 100 cities reduce stop-and-go traffic and the emissions that come with it.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+   "published": "2026-12-17T17:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/|Google Play introduced more ways to reach, build, and grow in 2026.",
+   "title": "Google Play introduced more ways to reach, build, and grow in 2026.",
+   "summary": "Google Play grew in 2026 with features like Play Shorts, Ask Play, and new developer tools. Watch the recap video for key updates.",
+   "url": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
+   "published": "2026-12-17T17:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/|A new fund to help scientists validate AI-generated ideas",
+   "title": "A new fund to help scientists validate AI-generated ideas",
+   "summary": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+   "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+   "published": "2026-12-17T17:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/|Docker Sandboxes Now Come with Built-in Inference",
    "title": "Docker Sandboxes Now Come with Built-in Inference",
    "summary": "Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage.",
@@ -2122,6 +2771,17 @@
    "published": "2026-12-17T15:17:57.000Z",
    "source": "Node.js",
    "category": "languages",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/|Watch the 2026 MLS Cup live on Apple TV",
+   "title": "Watch the 2026 MLS Cup live on Apple TV",
+   "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+   "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+   "published": "2026-12-17T14:59:13.771Z",
+   "source": "Apple Newsroom",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -2390,6 +3050,28 @@
    "critical": true
   },
   {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/|Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "published": "2026-12-16T20:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/|Balance lead volume and lead quality in your Google Ads campaigns.",
+   "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+   "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+   "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+   "published": "2026-12-16T20:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/|Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
    "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
    "summary": "Amazon FSx for OpenZFS is increasing the maximum number of volumes per file system by up to 16x, and user and group quotas per volume by up to 20x, allowing you to run even more workloads on your file systems to simplify administration and optimize costs. Amazon FSx for OpenZFS p",
@@ -2456,6 +3138,17 @@
    "critical": false
   },
   {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/|Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+   "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+   "summary": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+   "published": "2026-12-16T18:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "http://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update_01783658602.html|Chrome Beta for Desktop Update",
    "title": "Chrome Beta for Desktop Update",
    "summary": "The Chrome team is excited to announce the promotion of Chrome 161 to the Beta channel for Windows, Mac and Linux. Chrome 161.0.8219.4 contains our usual under-the-hood performance and stability tweaks, but there are also some cool new features to explore - please head to the Chr",
@@ -2474,6 +3167,17 @@
    "published": "2026-12-16T17:58:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/|How to use evals to make GitHub Copilot more effective",
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "published": "2026-12-16T17:31:44.000Z",
+   "source": "GitHub",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -2518,6 +3222,17 @@
    "published": "2026-12-16T17:00:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/|Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+   "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+   "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+   "published": "2026-12-16T17:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -2577,6 +3292,17 @@
    "critical": false
   },
   {
+   "id": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/|Micron and Apple expand partnership with American-made memory",
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "published": "2026-12-16T14:15:02.969Z",
+   "source": "Apple Newsroom",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "http://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01702610621.html|Chrome Beta for iOS Update",
    "title": "Chrome Beta for iOS Update",
    "summary": "Hi everyone! We've just released Chrome Beta 161 (161.0.8219.5) for iOS; it'll become available on App Store in the next few days. You can see a partial list of the changes in the Git log . If you find a new issue, please let us know by filing a bug . Chrome Release Team Google C",
@@ -2599,6 +3325,17 @@
    "critical": false
   },
   {
+   "id": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/|Apple Home Collection available starting today",
+   "title": "Apple Home Collection available starting today",
+   "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+   "published": "2026-12-16T13:59:05.309Z",
+   "source": "Apple Newsroom",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "http://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update_01979352354.html|Chrome Beta for Android Update",
    "title": "Chrome Beta for Android Update",
    "summary": "Hi everyone! We've just released Chrome Beta 161 (161.0.8219.7) for Android. It's now available on Google Play . You can see a partial list of the changes in the Git log . For details on new features, check out the Chromium blog , and for details on web platform updates, check he",
@@ -2606,6 +3343,39 @@
    "published": "2026-12-16T13:58:32.320Z",
    "source": "Chrome releases",
    "category": "os",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/|Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+   "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+   "summary": "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook. The post Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us appeared first on Meta Newsroom .",
+   "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+   "published": "2026-12-16T13:30:06.000Z",
+   "source": "Meta",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/|Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+   "title": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+   "summary": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom .",
+   "url": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
+   "published": "2026-12-16T11:00:12.000Z",
+   "source": "Meta",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/|Tell Your Story With New Muse Image and Video Features",
+   "title": "Tell Your Story With New Muse Image and Video Features",
+   "summary": "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2. The post Tell Your Story With New Muse Image and Video Features appeared first on Meta Newsroom .",
+   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+   "published": "2026-12-16T10:00:38.000Z",
+   "source": "Meta",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -2639,6 +3409,28 @@
    "published": "2026-12-16T08:00:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/|Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+   "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+   "summary": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom .",
+   "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+   "published": "2026-12-16T05:24:13.000Z",
+   "source": "Meta",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/|Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+   "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+   "summary": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
+   "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+   "published": "2026-12-16T05:16:27.000Z",
+   "source": "Meta",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -3160,6 +3952,17 @@
    "critical": false
   },
   {
+   "id": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/|How GitHub Copilot Fusion can save energy on coding agent tasks",
+   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+   "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "published": "2026-12-15T16:00:00.000Z",
+   "source": "GitHub",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/|How scientists really use AI, according to new data",
    "title": "How scientists really use AI, according to new data",
    "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
@@ -3171,6 +3974,17 @@
    "critical": false
   },
   {
+   "id": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/|Apple Music introduces Selfie Sing",
+   "title": "Apple Music introduces Selfie Sing",
+   "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+   "published": "2026-12-15T14:59:07.243Z",
+   "source": "Apple Newsroom",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/|3 things we learned from 60 million AI interactions",
    "title": "3 things we learned from 60 million AI interactions",
    "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
@@ -3178,6 +3992,28 @@
    "published": "2026-12-15T14:00:00.000Z",
    "source": "Google AI",
    "category": "ai",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/|Apple begins Mac mini final assembly in Houston",
+   "title": "Apple begins Mac mini final assembly in Houston",
+   "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+   "published": "2026-12-15T12:00:05.709Z",
+   "source": "Apple Newsroom",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/|Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
+   "title": "Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
+   "summary": "In the latest chapter of Meta's Scam Se Bacho initiative, we teamed up with Yuvaa and singer and composer Adnan Sami to turn scam awareness into a musical showdown. The post Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy appeared first on Meta Newsroom .",
+   "url": "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/",
+   "published": "2026-12-15T11:50:31.000Z",
+   "source": "Meta",
+   "category": "companies",
    "kind": "feature",
    "critical": false
   },
@@ -3325,6 +4161,39 @@
    "critical": false
   },
   {
+   "id": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/|Apple expands Siri AI to be even more helpful with 27.3 software updates",
+   "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+   "summary": "Available today, the 27.3 software updates make Siri AI even more capable, allowing it to help with more complex tasks across Apple apps and offering support for more languages.",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+   "published": "2026-12-14T18:17:32.169Z",
+   "source": "Apple Newsroom",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/|10 things to try with Siri AI",
+   "title": "10 things to try with Siri AI",
+   "summary": "With the 27.3 software updates available today, Siri AI becomes even more helpful, making it easier than ever to get things done across Apple products.",
+   "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+   "published": "2026-12-14T18:16:52.273Z",
+   "source": "Apple Newsroom",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/|The redesigned Apple Health app is now available",
+   "title": "The redesigned Apple Health app is now available",
+   "summary": "New health and fitness features and experiences are available today with iOS 27.3 and iPadOS 27.3 to support users throughout 2027 and beyond.",
+   "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+   "published": "2026-12-14T18:16:05.552Z",
+   "source": "Apple Newsroom",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "GHSA-27g4-8gfp-mm2j",
    "title": "parse-nested-form-data: parse-nested-form-data vulnerable to denial of service via large array indices",
    "summary": "### Impact A single form field with a large array index in its name, such as `a[100000000]`, blocks the JavaScript event loop while `parseFormData` runs. The time grows with the index: about 1.4 s for `a[10000000]`, about 14 s for `a[100000000]`, and minutes for `a[4294967294]`. ",
@@ -3457,6 +4326,17 @@
    "critical": false
   },
   {
+   "id": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/|What Should Companies Invest in When AI Models Keep Getting Better?",
+   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open sta",
+   "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "published": "2026-12-14T17:00:57.000Z",
+   "source": "NVIDIA",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
    "id": "GHSA-v5f6-vr9p-5pr6",
    "title": "@convex-dev/auth: Convex Auth v1: Account takeover with phone sign-in",
    "summary": "### Summary In `@convex-dev/auth` before 0.0.99, an unauthenticated attacker can take over existing user accounts in apps that use a phone (SMS) sign-in provider. Convex rolled out a temporary server-side fix to all Convex cloud deployments that applies the fix at runtime. Self-h",
@@ -3519,39 +4399,6 @@
    "published": "2026-12-14T00:00:00.000Z",
    "source": "Python",
    "category": "languages",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/coderabbit-design-production-codex|At CodeRabbit, a designer turns ideas into software with Codex",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "published": "2026-12-14T00:00:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/ollive-ai-decisions-api|Ollive AI keeps agents in check with the Decisions API and Codex",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "published": "2026-12-14T00:00:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/mixi-codex|How teams across MIXI build software with Codex",
-   "title": "How teams across MIXI build software with Codex",
-   "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "published": "2026-12-14T00:00:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
    "kind": "feature",
    "critical": false
   }
