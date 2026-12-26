@@ -11,6 +11,14 @@
     { "name": "React", "category": "languages", "url": "https://github.com/facebook/react/releases.atom" },
     { "name": "OpenAI", "category": "ai", "url": "https://openai.com/news/rss.xml" },
     { "name": "Google AI", "category": "ai", "url": "https://blog.google/technology/ai/rss/" },
-    { "name": "Anthropic SDK", "category": "ai", "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom" }
+    { "name": "Anthropic SDK", "category": "ai", "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom" },
+    { "name": "Microsoft", "category": "companies", "url": "https://blogs.microsoft.com/feed/" },
+    { "name": "Google", "category": "companies", "url": "https://blog.google/rss/" },
+    { "name": "Meta", "category": "companies", "url": "https://about.fb.com/news/feed/" },
+    { "name": "NVIDIA", "category": "companies", "url": "https://blogs.nvidia.com/feed/" },
+    { "name": "Apple Newsroom", "category": "companies", "url": "https://www.apple.com/newsroom/rss-feed.rss" },
+    { "name": "GitHub", "category": "companies", "url": "https://github.blog/feed/" },
+    { "name": "TechCrunch", "category": "companies", "url": "https://techcrunch.com/feed/" },
+    { "name": "Ars Technica", "category": "companies", "url": "https://feeds.arstechnica.com/arstechnica/index" }
   ]
 }
