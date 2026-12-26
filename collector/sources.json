@@ -1,0 +1,16 @@
+{
+  "feeds": [
+    { "name": "Apple releases", "category": "os", "url": "https://developer.apple.com/news/releases/rss/releases.rss" },
+    { "name": "Chrome releases", "category": "os", "url": "https://chromereleases.googleblog.com/feeds/posts/default" },
+    { "name": "Android Developers", "category": "os", "url": "https://android-developers.googleblog.com/feeds/posts/default" },
+    { "name": "AWS What's New", "category": "cloud", "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/" },
+    { "name": "Kubernetes", "category": "cloud", "url": "https://kubernetes.io/feed.xml" },
+    { "name": "Docker", "category": "cloud", "url": "https://www.docker.com/blog/feed/" },
+    { "name": "Python", "category": "languages", "url": "https://blog.python.org/rss.xml" },
+    { "name": "Node.js", "category": "languages", "url": "https://github.com/nodejs/node/releases.atom" },
+    { "name": "React", "category": "languages", "url": "https://github.com/facebook/react/releases.atom" },
+    { "name": "OpenAI", "category": "ai", "url": "https://openai.com/news/rss.xml" },
+    { "name": "Google AI", "category": "ai", "url": "https://blog.google/technology/ai/rss/" },
+    { "name": "Anthropic SDK", "category": "ai", "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom" }
+  ]
+}
