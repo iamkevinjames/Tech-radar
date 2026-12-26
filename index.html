@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tech Radar</title>
+<style>
+:root{color-scheme:light dark}
+body{margin:0 auto;max-width:640px;padding:0 16px 32px;font-family:system-ui,sans-serif;overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+button{font:inherit;padding:7px 12px;border-radius:18px;border:1px solid #8886;background:none;color:inherit}
+button[aria-pressed="true"]{background:#2f6fed;border-color:#2f6fed;color:#fff}
+input{box-sizing:border-box;width:100%;font:inherit;padding:9px 12px;border-radius:8px;border:1px solid #8886}
+a{display:block;padding:12px 0;border-bottom:1px solid #8884;color:inherit;text-decoration:none}
+small{font-weight:600;opacity:.7}
+.critical small{color:#d93025;opacity:1}
+a b{display:block;margin:4px 0}
+p{font-size:14px;opacity:.75;margin:0}
+</style>
+</head>
+<body>
+<h1>Tech Radar</h1>
+<div class="chips" id="kind"></div>
+<div class="chips" id="topic"></div>
+<input id="search" type="search" placeholder="Search, e.g. Android" aria-label="Search news">
+<p id="status">Loading…</p>
+<div id="list"></div>
+<script>
+const FEED = 'https://raw.githubusercontent.com/iamkevinjames/Tech-radar/main/data/feed.json';
+const filters = {
+  kind: { all: 'All', vulnerability: 'Security', feature: 'Features' },
+  topic: { all: 'Every topic', ai: 'AI', os: 'OS and browsers', cloud: 'Cloud', languages: 'Languages', companies: 'Companies', other: 'Other' },
+};
+const chosen = { kind: 'all', topic: 'all' };
+const $ = (id) => document.getElementById(id);
+let items = [], note = 'Loading…', limit = 100;
+
+function add(parent, tag, text) {
+  const el = parent.appendChild(document.createElement(tag));
+  el.textContent = text;
+  return el;
+}
+
+function render() {
+  const q = $('search').value.trim().toLowerCase();
+  const found = items.filter((i) =>
+    (chosen.kind === 'all' || i.kind === chosen.kind) &&
+    (chosen.topic === 'all' || i.category === chosen.topic) &&
+    (!q || `${i.title} ${i.summary} ${i.source}`.toLowerCase().includes(q)));
+  $('list').replaceChildren();
+  $('status').textContent = `${note} ${items.length ? found.length + ' items.' : ''}`;
+  for (const i of found.slice(0, limit)) {
+    const a = add($('list'), 'a', '');
+    if (/^https?:\/\//i.test(i.url)) a.href = i.url;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    if (i.critical) a.className = 'critical';
+    add(a, 'small', `${i.critical ? 'CRITICAL · ' : ''}${i.source} · ${new Date(i.published).toLocaleDateString()}`);
+    add(a, 'b', i.title);
+    add(a, 'p', i.summary);
+  }
+  if (found.length > limit) add($('list'), 'button', 'Show more').onclick = () => { limit += 100; render(); };
+}
+
+for (const [group, options] of Object.entries(filters)) {
+  for (const [value, label] of Object.entries(options)) {
+    const button = add($(group), 'button', label);
+    button.setAttribute('aria-pressed', value === 'all');
+    button.onclick = () => {
+      chosen[group] = value;
+      limit = 100;
+      for (const b of $(group).children) b.setAttribute('aria-pressed', b === button);
+      render();
+    };
+  }
+}
+$('search').oninput = () => { limit = 100; render(); };
+
+async function load() {
+  try {
+    const res = await fetch(FEED, { cache: 'no-store' });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const feed = await res.json();
+    items = feed.items;
+    note = `Updated ${new Date(feed.updatedAt).toLocaleString()}.`;
+  } catch (e) {
+    note = `Could not load news (${e.message}).`;
+  }
+  render();
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+load();
+</script>
+</body>
+</html>
