@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-27T16:41:57.760Z",
+ "updatedAt": "2026-12-27T17:12:22.052Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/|Asia-Pacific ends 2026 on high cyber alert",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "published": "2026-12-27T17:00:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/|The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
    "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
@@ -4388,17 +4399,6 @@
    "published": "2026-12-14T18:00:00.000Z",
    "source": "OpenAI",
    "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/|What Should Companies Invest in When AI Models Keep Getting Better?",
-   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-   "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open sta",
-   "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-   "published": "2026-12-14T17:00:57.000Z",
-   "source": "NVIDIA",
-   "category": "companies",
    "kind": "feature",
    "critical": false
   }
