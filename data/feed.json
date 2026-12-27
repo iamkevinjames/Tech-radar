@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-27T20:41:22.823Z",
+ "updatedAt": "2026-12-27T21:12:57.200Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/|Elizabeth Holmes has a new legal team",
+   "title": "Elizabeth Holmes has a new legal team",
+   "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+   "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+   "published": "2026-12-27T20:46:37.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/|Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -4385,17 +4396,6 @@
    "title": "watchOS 27.3 (24S310)",
    "summary": "View downloadsView release notes",
    "url": "https://developer.apple.com/news/releases/release-20261214b/",
-   "published": "2026-12-14T18:00:00.000Z",
-   "source": "Apple releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20261214a/|iPadOS 26.7.4 (23H226)",
-   "title": "iPadOS 26.7.4 (23H226)",
-   "summary": "View downloads",
-   "url": "https://developer.apple.com/news/releases/release-20261214a/",
    "published": "2026-12-14T18:00:00.000Z",
    "source": "Apple releases",
    "category": "os",
