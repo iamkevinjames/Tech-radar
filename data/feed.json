@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-27T19:12:08.256Z",
+ "updatedAt": "2026-12-27T19:41:31.537Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/|Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "published": "2026-12-27T19:32:22.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/|Vodafone says cyberattack affected ‘limited information about some customers’",
    "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
@@ -4388,17 +4399,6 @@
    "published": "2026-12-14T18:00:00.000Z",
    "source": "Apple releases",
    "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/index/meet-skydive|Meet Skydive",
-   "title": "Meet Skydive",
-   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-   "url": "https://openai.com/index/meet-skydive",
-   "published": "2026-12-14T18:00:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
    "kind": "feature",
    "critical": false
   }
