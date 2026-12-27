@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-27T17:12:22.052Z",
+ "updatedAt": "2026-12-27T17:41:37.774Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/|Vodafone says cyberattack affected ‘limited information about some customers’",
+   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+   "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+   "published": "2026-12-27T17:18:49.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/|Asia-Pacific ends 2026 on high cyber alert",
    "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -4385,17 +4396,6 @@
    "title": "Meet Skydive",
    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
    "url": "https://openai.com/index/meet-skydive",
-   "published": "2026-12-14T18:00:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/index/is-insurance-the-answer|Is insurance the answer?",
-   "title": "Is insurance the answer?",
-   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-   "url": "https://openai.com/index/is-insurance-the-answer",
    "published": "2026-12-14T18:00:00.000Z",
    "source": "OpenAI",
    "category": "ai",
