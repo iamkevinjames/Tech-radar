@@ -1,7 +1,29 @@
 {
- "updatedAt": "2026-12-27T14:41:55.347Z",
+ "updatedAt": "2026-12-27T15:12:58.846Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/|The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+   "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+   "published": "2026-12-27T15:00:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.python.org/2026/12/spe-refresh/|Modernising speed.python.org",
+   "title": "Modernising speed.python.org",
+   "summary": "What happened to the benchmark results on the Python Speed Center homepage?",
+   "url": "https://blog.python.org/2026/12/spe-refresh/",
+   "published": "2026-12-27T00:00:00.000Z",
+   "source": "Python",
+   "category": "languages",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/|North Korean crypto hacks are reportedly powered by AI and social engineering",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -4379,28 +4401,6 @@
    "category": "languages",
    "kind": "vulnerability",
    "critical": true
-  },
-  {
-   "id": "GHSA-8294-qrgq-r2pw",
-   "title": "@convex-dev/auth: Convex Auth v1: Password brute force bypassing the sign-in rate limit",
-   "summary": "### Summary **Convex strongly recommends Convex Auth v1 users to update to `@convex-dev/auth@0.0.99` or later.** `@convex-dev/auth` up to 0.0.98 does not apply its failed sign-in rate limit to every path that checks a password. An unauthenticated attacker who knows the email of a",
-   "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
-   "published": "2026-12-14T16:20:54.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "GHSA-x7w9-v9f4-288p",
-   "title": "convex: Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
-   "summary": "## Summary **Fix: in each project that uses a local deployment, update to `convex@1.41.0` or later, then run `npx convex dev` before using the local deployment again.** Before `convex@1.41.0`, the Convex CLI started every local deployment with the same hardcoded instance secret. ",
-   "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
-   "published": "2026-12-14T16:17:11.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": false
   }
  ]
 }
