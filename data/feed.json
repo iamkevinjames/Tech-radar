@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-27T21:41:24.956Z",
+ "updatedAt": "2026-12-27T22:13:19.299Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/|Tired of doomscrolling? Try these apps instead",
+   "title": "Tired of doomscrolling? Try these apps instead",
+   "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+   "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+   "published": "2026-12-27T22:00:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/|Elizabeth Holmes has a new legal team",
    "title": "Elizabeth Holmes has a new legal team",
@@ -4385,17 +4396,6 @@
    "title": "visionOS 27.3 (24N311)",
    "summary": "View downloadsView release notes",
    "url": "https://developer.apple.com/news/releases/release-20261214c/",
-   "published": "2026-12-14T18:00:00.000Z",
-   "source": "Apple releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20261214b/|watchOS 27.3 (24S310)",
-   "title": "watchOS 27.3 (24S310)",
-   "summary": "View downloadsView release notes",
-   "url": "https://developer.apple.com/news/releases/release-20261214b/",
    "published": "2026-12-14T18:00:00.000Z",
    "source": "Apple releases",
    "category": "os",
