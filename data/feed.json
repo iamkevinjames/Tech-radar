@@ -1,9 +1,18 @@
 {
- "updatedAt": "2026-12-28T16:42:19.026Z",
- "failed": [
-  "Google AI"
- ],
+ "updatedAt": "2026-12-28T17:14:17.582Z",
+ "failed": [],
  "items": [
+  {
+   "id": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/|Why zombie-ant corpses linger longer",
+   "title": "Why zombie-ant corpses linger longer",
+   "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+   "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+   "published": "2026-12-28T17:05:07.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/|6 ways to stick to your 2027 resolutions with Search",
    "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -56,6 +65,17 @@
    "published": "2026-12-28T15:00:00.000Z",
    "source": "TechCrunch",
    "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/|AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+   "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+   "summary": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&amp;A that Quick customers in AWS GovCloud (US-West) already use. With Flows, you describe a process in chat a",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+   "published": "2026-12-28T15:00:00.000Z",
+   "source": "AWS What's New",
+   "category": "cloud",
    "kind": "feature",
    "critical": false
   },
@@ -4379,28 +4399,6 @@
    "published": "2026-12-14T20:12:18.000Z",
    "source": "Anthropic SDK",
    "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/index/norad-tracks-santa-2026|OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "published": "2026-12-14T20:00:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/|Apple expands Siri AI to be even more helpful with 27.3 software updates",
-   "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
-   "summary": "Available today, the 27.3 software updates make Siri AI even more capable, allowing it to help with more complex tasks across Apple apps and offering support for more languages.",
-   "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-   "published": "2026-12-14T18:17:32.169Z",
-   "source": "Apple Newsroom",
-   "category": "companies",
    "kind": "feature",
    "critical": false
   }
