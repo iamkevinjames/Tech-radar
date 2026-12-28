@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-28T20:41:54.291Z",
+ "updatedAt": "2026-12-28T21:13:26.467Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/|Trump's attempts to prop up coal aren't working",
+   "title": "Trump's attempts to prop up coal aren't working",
+   "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+   "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+   "published": "2026-12-28T21:06:04.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/|When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -229,6 +240,17 @@
    "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
    "published": "2026-12-28T12:00:05.000Z",
    "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/|Can a word-guessing game keep AI under control?",
+   "title": "Can a word-guessing game keep AI under control?",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "published": "2026-12-28T08:55:00.000Z",
+   "source": "TechCrunch",
    "category": "companies",
    "kind": "feature",
    "critical": false
@@ -4377,28 +4399,6 @@
    "published": "2026-12-15T11:50:31.000Z",
    "source": "Meta",
    "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_01792384643.html|Chrome Dev for Android Update",
-   "title": "Chrome Dev for Android Update",
-   "summary": "Hi everyone! We've just released Chrome Dev 161 (161.0.8218.0) for Android. It's now available on Google Play . You can see a partial list of the changes in the Git log . For details on new features, check out the Chromium blog , and for details on web platform updates, check her",
-   "url": "http://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_01792384643.html",
-   "published": "2026-12-15T11:43:32.411Z",
-   "source": "Chrome releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/meesho-code-review-codex|How Meesho lets AI clear low-risk pull requests",
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "published": "2026-12-15T08:00:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
    "kind": "feature",
    "critical": false
   }
