@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-28T15:15:09.817Z",
+ "updatedAt": "2026-12-28T15:41:46.862Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/|Big scientific publisher down for five days due to cybersecurity incident",
+   "title": "Big scientific publisher down for five days due to cybersecurity incident",
+   "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+   "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+   "published": "2026-12-28T15:13:05.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/|The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
    "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
@@ -4389,17 +4400,6 @@
    "source": "GitHub Advisories",
    "category": "languages",
    "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20261214i/|App Store Connect Update",
-   "title": "App Store Connect Update",
-   "summary": "View release notes",
-   "url": "https://developer.apple.com/news/releases/release-20261214i/",
-   "published": "2026-12-14T18:00:00.000Z",
-   "source": "Apple releases",
-   "category": "os",
-   "kind": "feature",
    "critical": false
   }
  ]
