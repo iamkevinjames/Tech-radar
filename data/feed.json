@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-28T12:43:00.871Z",
+ "updatedAt": "2026-12-28T13:16:38.927Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/|2026 was the year that AI changed security forever",
+   "title": "2026 was the year that AI changed security forever",
+   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "published": "2026-12-28T13:00:38.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/|TV Technica: Our picks for best 2026 shows",
    "title": "TV Technica: Our picks for best 2026 shows",
@@ -4385,17 +4396,6 @@
    "title": "iPadOS 27.3 (24C69)",
    "summary": "View downloadsView release notes",
    "url": "https://developer.apple.com/news/releases/release-20261214f/",
-   "published": "2026-12-14T18:00:00.000Z",
-   "source": "Apple releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20261214e/|macOS 27.3 (26C62)",
-   "title": "macOS 27.3 (26C62)",
-   "summary": "View downloadsView release notes",
-   "url": "https://developer.apple.com/news/releases/release-20261214e/",
    "published": "2026-12-14T18:00:00.000Z",
    "source": "Apple releases",
    "category": "os",
