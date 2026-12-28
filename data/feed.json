@@ -1,7 +1,62 @@
 {
- "updatedAt": "2026-12-28T18:41:20.373Z",
+ "updatedAt": "2026-12-28T19:13:15.109Z",
  "failed": [],
  "items": [
+  {
+   "id": "GHSA-9q7f-p82q-6r7x",
+   "title": "@tapflowio/relay: Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+   "summary": "### Summary A client that can reach the relay port can stop the relay process without signing in, ending every session on it. ### Impact Upload handlers listened for errors on the multipart parser but not on each file's stream. A request body that ends inside a file part makes th",
+   "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+   "published": "2026-12-28T19:09:33.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/|How Hinge is courting an AI-wary Gen Z",
+   "title": "How Hinge is courting an AI-wary Gen Z",
+   "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+   "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+   "published": "2026-12-28T19:08:14.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "GHSA-x376-cmxx-85c7",
+   "title": "python-arango-async: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+   "summary": "### Vendor advisory **Fixed in python-arango-async 1.2.4.** Affected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixed in 8.3.4). ### Details `StandardCollection._build_filter_conditions`",
+   "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
+   "published": "2026-12-28T19:07:13.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-jpf2-wjmq-x6cf",
+   "title": "mantisbt/mantisbt: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+   "summary": "### Summary A low-privileged user can clone a public issue, copying attachments linked to private notes on the parent issue that they do not have access to. These copied attachments lose their association with the private note and become public. Hidden parent notes are also copie",
+   "url": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf",
+   "published": "2026-12-28T19:05:10.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-3rhv-q43w-vpjg",
+   "title": "tapflow: Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+   "summary": "### Summary POST /api/v1/auth/login reads the complete request body into memory before checking credentials, without a body size limit. In a test with a 768 MiB memory limit, an unauthenticated request caused the relay process to be killed and its HTTP endpoint to stop responding",
+   "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
+   "published": "2026-12-28T18:43:56.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/|Why zombie-ant corpses linger longer",
    "title": "Why zombie-ant corpses linger longer",
@@ -4345,61 +4400,6 @@
    "source": "Kubernetes",
    "category": "cloud",
    "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/|Python 3.16.0 alpha 3 is now available",
-   "title": "Python 3.16.0 alpha 3 is now available",
-   "summary": "Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None.",
-   "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
-   "published": "2026-12-15T00:00:00.000Z",
-   "source": "Python",
-   "category": "languages",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "CVE-2026-142119",
-   "title": "CVE-2026-142119: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-   "published": "2026-12-15T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2026-123903",
-   "title": "CVE-2026-123903: Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations,",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-   "published": "2026-12-15T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "cloud",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "GHSA-2mw9-3rwf-qwcg",
-   "title": "tedious: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
-   "summary": "### Summary The client accepts a server-sent ENVCHANGE PACKET_SIZE value without validating it. `OutgoingMessageStream._write()` computes the payload length as `packetSize - 8`. With a packet size of 8 the length is 0, so `slice(0, 0)` and `consume(0)` never shrink the buffer and",
-   "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
-   "published": "2026-12-14T22:07:23.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0|Anthropic SDK v2.21.0",
-   "title": "Anthropic SDK v2.21.0",
-   "summary": "Features api: add skill_id , message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add chat and session tags to the usage and cost reports api: add Claude Meetings to the product filter of the ",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
-   "published": "2026-12-14T20:12:18.000Z",
-   "source": "Anthropic SDK",
-   "category": "ai",
-   "kind": "feature",
    "critical": false
   }
  ]
