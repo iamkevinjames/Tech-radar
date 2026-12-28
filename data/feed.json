@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-28T21:41:30.166Z",
+ "updatedAt": "2026-12-28T22:14:28.210Z",
  "failed": [],
  "items": [
+  {
+   "id": "GHSA-9qhm-wq3j-j774",
+   "title": "node-forge: Forge: Host name check of forge.http ignores the names in subjectAltName",
+   "summary": "### Summary The default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host outside of its constraints. Fixed in node-f",
+   "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
+   "published": "2026-12-28T21:48:26.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "GHSA-q5xr-2c22-5qfr",
    "title": "node-forge: Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
@@ -4388,17 +4399,6 @@
    "published": "2026-12-15T14:59:07.243Z",
    "source": "Apple Newsroom",
    "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/|3 things we learned from 60 million AI interactions",
-   "title": "3 things we learned from 60 million AI interactions",
-   "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "published": "2026-12-15T14:00:00.000Z",
-   "source": "Google AI",
-   "category": "ai",
    "kind": "feature",
    "critical": false
   }
