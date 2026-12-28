@@ -1,6 +1,8 @@
 {
- "updatedAt": "2026-12-28T02:42:13.379Z",
- "failed": [],
+ "updatedAt": "2026-12-28T03:19:14.622Z",
+ "failed": [
+  "CISA KEV"
+ ],
  "items": [
   {
    "id": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/|Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
