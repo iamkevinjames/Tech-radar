@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T19:41:25.875Z",
+ "updatedAt": "2026-12-28T20:14:29.839Z",
  "failed": [],
  "items": [
   {
@@ -9,6 +9,17 @@
    "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
    "published": "2026-12-28T19:41:10.000Z",
    "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/|Scientists turned fish cells into lasers",
+   "title": "Scientists turned fish cells into lasers",
+   "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+   "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+   "published": "2026-12-28T19:35:02.000Z",
+   "source": "Ars Technica",
    "category": "companies",
    "kind": "feature",
    "critical": false
@@ -66,6 +77,17 @@
    "source": "GitHub Advisories",
    "category": "languages",
    "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/|AWS IoT Core now supports P-384 server certificates for custom domains",
+   "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+   "summary": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384 cer",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+   "published": "2026-12-28T18:31:00.000Z",
+   "source": "AWS What's New",
+   "category": "cloud",
+   "kind": "feature",
    "critical": false
   },
   {
@@ -4374,28 +4396,6 @@
    "title": "Catching Jetpack Compose performance gotchas with your AI coding agent",
    "summary": "On a modern 120 Hz Android phone, your app gets roughly 8.3 milliseconds to produce each frame. Meet that metric every time and everything feels smooth. Miss it, and your users feel the stutter right away.",
    "url": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent",
-   "published": "2026-12-15T00:00:00.000Z",
-   "source": "Android Developers",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling|Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills",
-   "title": "Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills",
-   "summary": "Today, we're sharing the latest updates to Android CLI.",
-   "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
-   "published": "2026-12-15T00:00:00.000Z",
-   "source": "Android Developers",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android|Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android",
-   "title": "Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android",
-   "summary": "Today, we are thrilled to announce the release of the refreshed AndroidX Biometric (version 1.4.0) and the brand-new AndroidX Biometric Compose (version 1.4.0) libraries, redesigned from the ground up for modern Android app development.",
-   "url": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
    "published": "2026-12-15T00:00:00.000Z",
    "source": "Android Developers",
    "category": "os",
