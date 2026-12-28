@@ -1,7 +1,29 @@
 {
- "updatedAt": "2026-12-28T13:41:56.850Z",
+ "updatedAt": "2026-12-28T14:16:28.605Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/|Energy storage had a big 2026. Its future looks even brighter.",
+   "title": "Energy storage had a big 2026. Its future looks even brighter.",
+   "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+   "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+   "published": "2026-12-28T14:04:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/|Pigeons in mo-cap gear show how attention spreads predator alerts",
+   "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+   "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+   "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+   "published": "2026-12-28T14:00:34.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/|2026 was the year that AI changed security forever",
    "title": "2026 was the year that AI changed security forever",
@@ -4374,28 +4396,6 @@
    "title": "Xcode 27.3 (27C47)",
    "summary": "View downloadsView release notes",
    "url": "https://developer.apple.com/news/releases/release-20261214h/",
-   "published": "2026-12-14T18:00:00.000Z",
-   "source": "Apple releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20261214g/|iOS 27.3 (24C69)",
-   "title": "iOS 27.3 (24C69)",
-   "summary": "View downloadsView release notes",
-   "url": "https://developer.apple.com/news/releases/release-20261214g/",
-   "published": "2026-12-14T18:00:00.000Z",
-   "source": "Apple releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20261214f/|iPadOS 27.3 (24C69)",
-   "title": "iPadOS 27.3 (24C69)",
-   "summary": "View downloadsView release notes",
-   "url": "https://developer.apple.com/news/releases/release-20261214f/",
    "published": "2026-12-14T18:00:00.000Z",
    "source": "Apple releases",
    "category": "os",
