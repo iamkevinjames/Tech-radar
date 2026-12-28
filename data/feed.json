@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-28T11:42:17.001Z",
+ "updatedAt": "2026-12-28T12:21:20.941Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/|TV Technica: Our picks for best 2026 shows",
+   "title": "TV Technica: Our picks for best 2026 shows",
+   "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+   "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+   "published": "2026-12-28T12:00:05.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/|Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -4385,17 +4396,6 @@
    "title": "macOS 27.3 (26C62)",
    "summary": "View downloadsView release notes",
    "url": "https://developer.apple.com/news/releases/release-20261214e/",
-   "published": "2026-12-14T18:00:00.000Z",
-   "source": "Apple releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20261214d/|tvOS 27.3 (24K312)",
-   "title": "tvOS 27.3 (24K312)",
-   "summary": "View downloadsView release notes",
-   "url": "https://developer.apple.com/news/releases/release-20261214d/",
    "published": "2026-12-14T18:00:00.000Z",
    "source": "Apple releases",
    "category": "os",
