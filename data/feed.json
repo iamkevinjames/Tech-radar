@@ -1,7 +1,29 @@
 {
- "updatedAt": "2026-12-28T21:13:26.467Z",
+ "updatedAt": "2026-12-28T21:41:30.166Z",
  "failed": [],
  "items": [
+  {
+   "id": "GHSA-q5xr-2c22-5qfr",
+   "title": "node-forge: Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+   "summary": "### Summary `util.decode64()` decoded a misplaced \"=\" to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the signature still verified. Fixed in node-forge 1.4.6. ### Details `util.dec",
+   "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
+   "published": "2026-12-28T21:29:37.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/|Megaspeed now faces criminal charges in Singapore",
+   "title": "Megaspeed now faces criminal charges in Singapore",
+   "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+   "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+   "published": "2026-12-28T21:24:37.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/|Trump's attempts to prop up coal aren't working",
    "title": "Trump's attempts to prop up coal aren't working",
@@ -4377,28 +4399,6 @@
    "published": "2026-12-15T14:00:00.000Z",
    "source": "Google AI",
    "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/|Apple begins Mac mini final assembly in Houston",
-   "title": "Apple begins Mac mini final assembly in Houston",
-   "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
-   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-   "published": "2026-12-15T12:00:05.709Z",
-   "source": "Apple Newsroom",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/|Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
-   "title": "Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
-   "summary": "In the latest chapter of Meta's Scam Se Bacho initiative, we teamed up with Yuvaa and singer and composer Adnan Sami to turn scam awareness into a musical showdown. The post Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy appeared first on Meta Newsroom .",
-   "url": "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/",
-   "published": "2026-12-15T11:50:31.000Z",
-   "source": "Meta",
-   "category": "companies",
    "kind": "feature",
    "critical": false
   }
