@@ -1,7 +1,29 @@
 {
- "updatedAt": "2026-12-28T20:14:29.839Z",
+ "updatedAt": "2026-12-28T20:41:54.291Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/|When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "published": "2026-12-28T20:33:01.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "GHSA-h42g-x9f9-rgvr",
+   "title": "nu.validator:validator: Validator has remote code execution in the checker service through request-supplied schemas",
+   "summary": "### Impact When the checker runs as a web service — `nu.validator.servlet.Main`, `vnu.war`, or the Docker image — an unauthenticated request can run arbitrary commands on the server, as the user the checker runs as. It can also read any file that user can read. The service’s `sch",
+   "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+   "published": "2026-12-28T20:30:37.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": true
+  },
   {
    "id": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/|Talk softly and carry a smart ring? Six dictation gadgets for the new year",
    "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
@@ -4377,28 +4399,6 @@
    "published": "2026-12-15T08:00:00.000Z",
    "source": "OpenAI",
    "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/index/enterprise-ai-in-2027|AI use is accelerating. So is the gap between companies.",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
-   "published": "2026-12-15T06:00:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent|Catching Jetpack Compose performance gotchas with your AI coding agent",
-   "title": "Catching Jetpack Compose performance gotchas with your AI coding agent",
-   "summary": "On a modern 120 Hz Android phone, your app gets roughly 8.3 milliseconds to produce each frame. Meet that metric every time and everything feels smooth. Miss it, and your users feel the stutter right away.",
-   "url": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent",
-   "published": "2026-12-15T00:00:00.000Z",
-   "source": "Android Developers",
-   "category": "os",
    "kind": "feature",
    "critical": false
   }
