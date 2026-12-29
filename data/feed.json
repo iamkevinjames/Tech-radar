@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T01:49:12.802Z",
+ "updatedAt": "2026-12-29T02:30:50.752Z",
  "failed": [],
  "items": [
   {
@@ -298,6 +298,39 @@
    "category": "companies",
    "kind": "feature",
    "critical": false
+  },
+  {
+   "id": "CVE-2026-152654",
+   "title": "CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-releva",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "published": "2026-12-28T00:00:00.000Z",
+   "source": "CISA KEV",
+   "category": "other",
+   "kind": "vulnerability",
+   "critical": true
+  },
+  {
+   "id": "CVE-2026-139968",
+   "title": "CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability",
+   "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+   "published": "2026-12-28T00:00:00.000Z",
+   "source": "CISA KEV",
+   "category": "other",
+   "kind": "vulnerability",
+   "critical": true
+  },
+  {
+   "id": "CVE-2026-155261",
+   "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+   "published": "2026-12-28T00:00:00.000Z",
+   "source": "CISA KEV",
+   "category": "other",
+   "kind": "vulnerability",
+   "critical": true
   },
   {
    "id": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/|Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -4367,39 +4400,6 @@
    "source": "GitHub Advisories",
    "category": "languages",
    "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "GHSA-jj2p-32j7-whj2",
-   "title": "hpax: hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
-   "summary": "### Summary `hpax`, the Elixir HPACK (HTTP/2 header compression) decoder used by the Mint/Bandit ecosystem, decodes HPACK variable-length integers with no cap on the decoded value or the number of continuation octets. An unauthenticated remote attacker who can send an HTTP/2 head",
-   "url": "https://github.com/advisories/GHSA-jj2p-32j7-whj2",
-   "published": "2026-12-15T16:22:06.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/|How GitHub Copilot Fusion can save energy on coding agent tasks",
-   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-   "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
-   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-   "published": "2026-12-15T16:00:00.000Z",
-   "source": "GitHub",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/|How scientists really use AI, according to new data",
-   "title": "How scientists really use AI, according to new data",
-   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "published": "2026-12-15T15:00:00.000Z",
-   "source": "Google AI",
-   "category": "ai",
-   "kind": "feature",
    "critical": false
   }
  ]
