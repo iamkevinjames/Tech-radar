@@ -1,7 +1,51 @@
 {
- "updatedAt": "2026-12-29T15:41:46.746Z",
+ "updatedAt": "2026-12-29T16:16:33.003Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/|Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "published": "2026-12-29T16:05:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/|Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared fi",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "published": "2026-12-29T16:00:00.000Z",
+   "source": "GitHub",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/|The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+   "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+   "published": "2026-12-29T16:00:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/|AI will get cheaper to use, and pricier to build, in 2027",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "published": "2026-12-29T15:45:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/|The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
    "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
@@ -4356,50 +4400,6 @@
    "source": "Apple releases",
    "category": "os",
    "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20261215b/|visionOS 27.4 beta (24N5531g)",
-   "title": "visionOS 27.4 beta (24N5531g)",
-   "summary": "View downloadsView release notes",
-   "url": "https://developer.apple.com/news/releases/release-20261215b/",
-   "published": "2026-12-15T18:00:00.000Z",
-   "source": "Apple releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20261215a/|watchOS 27.4 beta (24S5531e)",
-   "title": "watchOS 27.4 beta (24S5531e)",
-   "summary": "View downloadsView release notes",
-   "url": "https://developer.apple.com/news/releases/release-20261215a/",
-   "published": "2026-12-15T18:00:00.000Z",
-   "source": "Apple releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/index/the-judgement-bubble|The judgement bubble",
-   "title": "The judgement bubble",
-   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "published": "2026-12-15T18:00:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/index/dynamic-weird-machine-programming|Dynamic Weird Machine Programming",
-   "title": "Dynamic Weird Machine Programming",
-   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "published": "2026-12-15T18:00:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
-   "kind": "vulnerability",
    "critical": false
   }
  ]
