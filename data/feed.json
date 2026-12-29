@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-29T16:16:33.003Z",
+ "updatedAt": "2026-12-29T16:41:25.637Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/|Why nuclear startups are supersizing their small modular reactors",
+   "title": "Why nuclear startups are supersizing their small modular reactors",
+   "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+   "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+   "published": "2026-12-29T16:17:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/|Nvidia’s biggest startup bets since 2023, from AI labs to robots",
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -4385,17 +4396,6 @@
    "title": "macOS 27.4 beta (26D5036g)",
    "summary": "View downloadsView release notes",
    "url": "https://developer.apple.com/news/releases/release-20261215d/",
-   "published": "2026-12-15T18:00:00.000Z",
-   "source": "Apple releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20261215c/|tvOS 27.4 beta (24K5531f)",
-   "title": "tvOS 27.4 beta (24K5531f)",
-   "summary": "View downloadsView release notes",
-   "url": "https://developer.apple.com/news/releases/release-20261215c/",
    "published": "2026-12-15T18:00:00.000Z",
    "source": "Apple releases",
    "category": "os",
