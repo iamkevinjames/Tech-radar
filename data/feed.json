@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-29T18:17:53.462Z",
+ "updatedAt": "2026-12-29T18:42:04.806Z",
  "failed": [],
  "items": [
+  {
+   "id": "GHSA-3749-gxg9-4qm7",
+   "title": "node-forge: Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID",
+   "summary": "### Summary `pki.verifyCertificateChain()` checks only the names in subjectAltName extensions with the OID `2.5.29.17` against name constraints, but node-forge also parses the deprecated OID `2.5.29.7` as `subjectAltName`, and `cert.getExtension('subjectAltName')` can return it. ",
+   "url": "https://github.com/advisories/GHSA-3749-gxg9-4qm7",
+   "published": "2026-12-29T18:33:08.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/|Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
    "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
@@ -221,6 +232,50 @@
    "category": "companies",
    "kind": "feature",
    "critical": false
+  },
+  {
+   "id": "CVE-2026-161211",
+   "title": "CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user r",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+   "published": "2026-12-29T00:00:00.000Z",
+   "source": "CISA KEV",
+   "category": "other",
+   "kind": "vulnerability",
+   "critical": true
+  },
+  {
+   "id": "CVE-2026-52728",
+   "title": "CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+   "published": "2026-12-29T00:00:00.000Z",
+   "source": "CISA KEV",
+   "category": "other",
+   "kind": "vulnerability",
+   "critical": true
+  },
+  {
+   "id": "CVE-2020-15175",
+   "title": "CVE-2020-15175: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing s",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+   "published": "2026-12-29T00:00:00.000Z",
+   "source": "CISA KEV",
+   "category": "other",
+   "kind": "vulnerability",
+   "critical": true
+  },
+  {
+   "id": "CVE-2026-149358",
+   "title": "CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose sup",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+   "published": "2026-12-29T00:00:00.000Z",
+   "source": "CISA KEV",
+   "category": "other",
+   "kind": "vulnerability",
+   "critical": true
   },
   {
    "id": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/|AI’s gift to workers in 2027 could be more security holes to patch",
@@ -4344,61 +4399,6 @@
    "published": "2026-12-16T00:00:00.000Z",
    "source": "CISA KEV",
    "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2024-37152",
-   "title": "CVE-2024-37152: Argo Project Argo CD Improper Authentication Vulnerability",
-   "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2023-45648",
-   "title": "CVE-2023-45648: Apache Tomcat Improper Input Validation Vulnerability",
-   "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially ena",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "cloud",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2022-0342",
-   "title": "CVE-2022-0342: Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-   "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2026-142383",
-   "title": "CVE-2026-142383: Fortinet FortiWeb Path Traversal Vulnerability",
-   "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "cloud",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2026-131524",
-   "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-   "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "cloud",
    "kind": "vulnerability",
    "critical": true
   }
