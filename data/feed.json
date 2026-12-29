@@ -1,7 +1,51 @@
 {
- "updatedAt": "2026-12-29T19:41:30.831Z",
+ "updatedAt": "2026-12-29T20:15:43.479Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/|XPeng CEO says humanoid robots could become more profitable than its cars",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "published": "2026-12-29T20:15:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "GHSA-qxp6-2fh7-hvwj",
+   "title": "tar: node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process",
+   "summary": "### Summary In `codecStream`, the zlib `'data'` handler pushes into the output `ReadableStream` controller without checking whether it's already finished. When the input of a gzip archive errors partway (an upload cut short and reset, or an origin that resets mid-download), the e",
+   "url": "https://github.com/advisories/GHSA-qxp6-2fh7-hvwj",
+   "published": "2026-12-29T20:14:48.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-q6pp-gp3x-fc7h",
+   "title": "tar: node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory",
+   "summary": "## Summary In tar 8.x, `ReadEntry.arrayBuffer()` (and `bytes()`) can return the whole memory block behind the input chunk instead of a copy of the entry body. For gzip, brotli and zstd archives that's zlib's 64 KiB output buffer. For a small `Buffer` input it's Node's shared Buff",
+   "url": "https://github.com/advisories/GHSA-q6pp-gp3x-fc7h",
+   "published": "2026-12-29T20:03:27.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/|SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+   "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+   "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal ",
+   "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+   "published": "2026-12-29T19:44:30.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "http://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos_01972317161.html|Beta Channel Update for ChromeOS / ChromeOS Flex",
    "title": "Beta Channel Update for ChromeOS / ChromeOS Flex",
@@ -66,6 +110,17 @@
    "source": "GitHub Advisories",
    "category": "languages",
    "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/|Amazon Connect Customer now lets you disable after contact work for individual agents",
+   "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+   "summary": "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner operations. Previously, ACW applied to every contact, with ",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+   "published": "2026-12-29T18:00:00.000Z",
+   "source": "AWS What's New",
+   "category": "cloud",
+   "kind": "feature",
    "critical": false
   },
   {
@@ -4344,61 +4399,6 @@
    "published": "2026-12-16T00:00:00.000Z",
    "source": "CISA KEV",
    "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2025-4576",
-   "title": "CVE-2025-4576: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2025-4123",
-   "title": "CVE-2025-4123: Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-   "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2025-4388",
-   "title": "CVE-2025-4388: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2025-46337",
-   "title": "CVE-2025-46337: ADOdb SQL Injection Vulnerability",
-   "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2024-38474",
-   "title": "CVE-2024-38474: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-   "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "cloud",
    "kind": "vulnerability",
    "critical": true
   }
