@@ -1,7 +1,29 @@
 {
- "updatedAt": "2026-12-29T20:42:02.352Z",
+ "updatedAt": "2026-12-29T21:14:08.933Z",
  "failed": [],
  "items": [
+  {
+   "id": "GHSA-6946-mq52-g438",
+   "title": "uproot: Uproot: Code Injection via TStreamerInfo Metadata",
+   "summary": "Uproot dynamically generates Python class source from ROOT TStreamerInfo records and compiles it at runtime. Some file-controlled streamer metadata fields are interpolated into generated Python source without safe quoting, such as `repr()` / `!r`. An attacker who can provide a cr",
+   "url": "https://github.com/advisories/GHSA-6946-mq52-g438",
+   "published": "2026-12-29T20:59:43.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/|Politics overrules personal experience: partisanship and antidepressants",
+   "title": "Politics overrules personal experience: partisanship and antidepressants",
+   "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+   "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+   "published": "2026-12-29T20:41:40.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/|XPeng CEO says humanoid robots could become more profitable than its cars",
    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -165,6 +187,17 @@
    "source": "GitHub Advisories",
    "category": "languages",
    "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/|Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+   "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+   "summary": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a cu",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+   "published": "2026-12-29T17:00:13.000Z",
+   "source": "AWS What's New",
+   "category": "cloud",
+   "kind": "feature",
    "critical": false
   },
   {
@@ -4363,39 +4396,6 @@
    "title": "CVE-2026-58072: Veeam Service Provider Console Path Traversal Vulnerability",
    "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2026-58073",
-   "title": "CVE-2026-58073: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2026-41225",
-   "title": "CVE-2026-41225: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-   "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2025-54249",
-   "title": "CVE-2025-54249: Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-   "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
    "published": "2026-12-16T00:00:00.000Z",
    "source": "CISA KEV",
    "category": "other",
