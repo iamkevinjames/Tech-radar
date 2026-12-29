@@ -1,7 +1,29 @@
 {
- "updatedAt": "2026-12-29T17:14:12.915Z",
+ "updatedAt": "2026-12-29T17:42:00.639Z",
  "failed": [],
  "items": [
+  {
+   "id": "GHSA-hfjj-rfm5-6x53",
+   "title": "@cubejs-backend/prestodb-driver: Cube: SQL Injection in database drivers via a specially crafted request",
+   "summary": "### Impact A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments using an affected database driver. Depending on the data source and configuration, this may bypass row-level security and disclose data the user is not authorized t",
+   "url": "https://github.com/advisories/GHSA-hfjj-rfm5-6x53",
+   "published": "2026-12-29T17:39:27.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-m65f-q5gj-hg46",
+   "title": "io.kestra:kestra: Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext credentials",
+   "summary": "## Summary Kestra's management endpoint on port 8081 exposes the complete configuration of every currently running task through unauthenticated `GET /worker`. This remains unauthenticated when Kestra OSS Basic Auth (`kestra.server.basic-auth`) is enabled and correctly protects th",
+   "url": "https://github.com/advisories/GHSA-m65f-q5gj-hg46",
+   "published": "2026-12-29T17:33:44.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/|Why nuclear startups are supersizing their small modular reactors",
    "title": "Why nuclear startups are supersizing their small modular reactors",
@@ -4378,28 +4400,6 @@
    "source": "GitHub Advisories",
    "category": "languages",
    "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20261215f/|iOS 27.4 beta (24D5036h)",
-   "title": "iOS 27.4 beta (24D5036h)",
-   "summary": "View downloadsView release notes",
-   "url": "https://developer.apple.com/news/releases/release-20261215f/",
-   "published": "2026-12-15T18:00:00.000Z",
-   "source": "Apple releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20261215e/|iPadOS 27.4 beta (24D5036h)",
-   "title": "iPadOS 27.4 beta (24D5036h)",
-   "summary": "View downloadsView release notes",
-   "url": "https://developer.apple.com/news/releases/release-20261215e/",
-   "published": "2026-12-15T18:00:00.000Z",
-   "source": "Apple releases",
-   "category": "os",
-   "kind": "feature",
    "critical": false
   }
  ]
