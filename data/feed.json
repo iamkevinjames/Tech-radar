@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-29T19:13:25.335Z",
+ "updatedAt": "2026-12-29T19:41:30.831Z",
  "failed": [],
  "items": [
+  {
+   "id": "http://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos_01972317161.html|Beta Channel Update for ChromeOS / ChromeOS Flex",
+   "title": "Beta Channel Update for ChromeOS / ChromeOS Flex",
+   "summary": "The Beta channel is being updated to OS version 16905.31.0 (Browser version 160.0.8195.88) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a bug Visit our ChromeOS communities General: Chromebook Help Community Beta Specific: ",
+   "url": "http://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos_01972317161.html",
+   "published": "2026-12-29T18:38:43.974Z",
+   "source": "Chrome releases",
+   "category": "os",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "GHSA-3749-gxg9-4qm7",
    "title": "node-forge: Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID",
@@ -4388,17 +4399,6 @@
    "published": "2026-12-16T00:00:00.000Z",
    "source": "CISA KEV",
    "category": "cloud",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2024-25608",
-   "title": "CVE-2024-25608: Liferay Portal and DXP Open Redirect Vulnerability",
-   "summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
    "kind": "vulnerability",
    "critical": true
   }
