@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-29T14:41:39.689Z",
+ "updatedAt": "2026-12-29T15:15:13.783Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/|The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+   "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+   "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+   "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+   "published": "2026-12-29T15:00:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/|Unauthorized exfiltration from a testing environment",
    "title": "Unauthorized exfiltration from a testing environment",
@@ -4389,17 +4400,6 @@
    "source": "OpenAI",
    "category": "ai",
    "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/|A more helpful creative agent in Google Flow",
-   "title": "A more helpful creative agent in Google Flow",
-   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "published": "2026-12-15T18:00:00.000Z",
-   "source": "Google AI",
-   "category": "ai",
-   "kind": "feature",
    "critical": false
   }
  ]
