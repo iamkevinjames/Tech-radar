@@ -1,7 +1,73 @@
 {
- "updatedAt": "2026-12-29T17:42:00.639Z",
+ "updatedAt": "2026-12-29T18:17:53.462Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/|Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+   "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+   "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+   "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+   "published": "2026-12-29T18:10:01.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "GHSA-m29p-c7xq-xwj3",
+   "title": "node-forge: Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate",
+   "summary": "### Summary `pki.verifyCertificateChain()` applies the nameConstraints of the trust anchor that issued the last certificate in the chain only if that certificate is not self-issued. A chain that ends in a certificate with the anchor's name, signed by the anchor, is accepted witho",
+   "url": "https://github.com/advisories/GHSA-m29p-c7xq-xwj3",
+   "published": "2026-12-29T18:06:34.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-4f2g-8g52-xpr2",
+   "title": "node-forge: Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()",
+   "summary": "### Summary `pki.verifyCertificateChain()` accepts certificates that contain the same extension more than once and uses only the first copy. A certificate whose first `basicConstraints` and `keyUsage` extensions allow it to act as a CA is accepted as one, even if later copies add",
+   "url": "https://github.com/advisories/GHSA-4f2g-8g52-xpr2",
+   "published": "2026-12-29T18:04:57.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-r7jh-phfh-fm3q",
+   "title": "github.com/0xJacky/Nginx-UI: Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens",
+   "summary": "### Summary Nginx UI mounted the cosy debug router under `/api/debug`, which any authenticated caller could reach, including `api:read` service tokens. It served an in-memory trace store of audited requests and responses, and pprof. The audit sanitizer only redacted login and sec",
+   "url": "https://github.com/advisories/GHSA-r7jh-phfh-fm3q",
+   "published": "2026-12-29T18:02:22.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-q7pr-3hx6-cgc4",
+   "title": "smallvec: SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory",
+   "summary": "## Details `From > for SmallVec ` adopts the pointer, length, and capacity of the `Cow::Owned` Vec, then returns. It does not stop that Vec from being dropped. The Vec frees the allocation and drops its elements before the returned SmallVec can be used or dropped. Ordinary use of",
+   "url": "https://github.com/advisories/GHSA-q7pr-3hx6-cgc4",
+   "published": "2026-12-29T17:56:59.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-g8j9-wcpg-fwqf",
+   "title": "rnrun: ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm",
+   "summary": "### Impact reactnative-esm ran `npm install` and `bun install` of user-requested packages without `--ignore-scripts`, so a malicious package's lifecycle scripts (preinstall/postinstall) executed on the server. Separately, the service listened on `0.0.0.0:5200`, making it reachabl",
+   "url": "https://github.com/advisories/GHSA-g8j9-wcpg-fwqf",
+   "published": "2026-12-29T17:48:00.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "GHSA-hfjj-rfm5-6x53",
    "title": "@cubejs-backend/prestodb-driver: Cube: SQL Injection in database drivers via a specially crafted request",
@@ -98,6 +164,28 @@
    "published": "2026-12-29T15:00:00.000Z",
    "source": "TechCrunch",
    "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/|60 of our biggest announcements in 2026",
+   "title": "60 of our biggest announcements in 2026",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "published": "2026-12-29T15:00:00.000Z",
+   "source": "Google AI",
+   "category": "ai",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/|The latest AI news we announced in December 2026",
+   "title": "The latest AI news we announced in December 2026",
+   "summary": "Here are Google’s latest AI updates from December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "published": "2026-12-29T15:00:00.000Z",
+   "source": "Google AI",
+   "category": "ai",
    "kind": "feature",
    "critical": false
   },
@@ -4313,94 +4401,6 @@
    "category": "cloud",
    "kind": "vulnerability",
    "critical": true
-  },
-  {
-   "id": "CVE-2026-145705",
-   "title": "CVE-2026-145705: Microsoft Windows Out-of-bounds Read Vulnerability",
-   "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "os",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html|Chrome for Android Update",
-   "title": "Chrome for Android Update",
-   "summary": "Hi, everyone! We've just released Chrome 159 (159.0.8154.107) for Android. It'll become available on Google Play over the next few days. This release includes stability and performance improvements. You can see a full list of the changes in the Git log . If you find a new issue, ",
-   "url": "http://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html",
-   "published": "2026-12-15T23:00:00.000Z",
-   "source": "Chrome releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/|AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
-   "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
-   "summary": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and li",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
-   "published": "2026-12-15T22:56:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html|Extended Stable Update for Desktop",
-   "title": "Extended Stable Update for Desktop",
-   "summary": "The Extended Stable channel has been updated to 156.0.8078.157 for Windows and Mac, which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log . Security Fixes Note: Access to bug details and links may be kept restricted until a m",
-   "url": "http://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html",
-   "published": "2026-12-15T21:49:57.637Z",
-   "source": "Chrome releases",
-   "category": "os",
-   "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html|Stable Channel Update for Desktop",
-   "title": "Stable Channel Update for Desktop",
-   "summary": "The Stable channel has been updated to 159.0.8154.107/.108 for Windows and Mac and 159.0.8154.107 to Linux which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log Security Fixes and Rewards Note: Access to bug details and links",
-   "url": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
-   "published": "2026-12-15T21:49:52.454Z",
-   "source": "Chrome releases",
-   "category": "os",
-   "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "GHSA-9q2g-22gh-hmgg",
-   "title": "coder.coder-remote: Coder VS Code extension allowed workspace settings to trigger command execution",
-   "summary": "### Impact The Coder extension for VS Code allowed workspace and folder settings to override security-sensitive Coder settings. A malicious repository could include a `.vscode/settings.json` file that changed settings such as `coder.headerCommand` or `coder.tlsCertRefreshCommand`",
-   "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
-   "published": "2026-12-15T21:12:36.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/chrome-stable-for-ios-update_01243705994.html|Chrome Stable for iOS Update",
-   "title": "Chrome Stable for iOS Update",
-   "summary": "Hi everyone! We've just released Chrome Stable 160 (160.0.8195.43) for iOS; it'll become available on App Store in the next few hours. This release includes stability and performance improvements. You can see a full list of the changes in the Git log . If you find a new issue, pl",
-   "url": "http://chromereleases.googleblog.com/2026/12/chrome-stable-for-ios-update_01243705994.html",
-   "published": "2026-12-15T20:13:32.614Z",
-   "source": "Chrome releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "GHSA-c59h-fq4p-r36r",
-   "title": "mint: Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
-   "summary": "### Summary Mint (`Mint.HTTP1`) contains an unbounded-memory denial of service in its chunked transfer-encoding decoder. When decoding a `chunked` response body, Mint buffers every partial fragment of the current chunk in memory and does not release it to the caller until the ful",
-   "url": "https://github.com/advisories/GHSA-c59h-fq4p-r36r",
-   "published": "2026-12-15T19:43:57.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": false
   }
  ]
 }
