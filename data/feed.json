@@ -1,7 +1,139 @@
 {
- "updatedAt": "2026-12-29T23:14:32.373Z",
+ "updatedAt": "2026-12-29T23:41:27.900Z",
  "failed": [],
  "items": [
+  {
+   "id": "GHSA-g43v-85q5-vxpx",
+   "title": "node-forge: Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain()",
+   "summary": "### Summary `pki.verifyCertificateChain()` compares host names with name constraints literally. A fully qualified host name with a trailing dot, such as `evil.com.`, is the same host as `evil.com` for host name matching, but it was not matched by an excluded subtree for `evil.com",
+   "url": "https://github.com/advisories/GHSA-g43v-85q5-vxpx",
+   "published": "2026-12-29T23:36:24.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-v534-89xw-5wvm",
+   "title": "node-forge: Forge: Name constraints bypass via wildcard dNSNames in verifyCertificateChain()",
+   "summary": "### Summary `pki.verifyCertificateChain()` compares a wildcard dNSName such as `*.example.com` with excluded name constraint subtrees as written. Under a CA whose excluded subtrees contain `bank.example.com`, a certificate for `*.example.com` was accepted, although host name matc",
+   "url": "https://github.com/advisories/GHSA-v534-89xw-5wvm",
+   "published": "2026-12-29T23:35:34.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-hvfg-x766-5wj9",
+   "title": "node-forge: Forge: ASN.1 quadratic parsing time via BIT STRING decoding",
+   "summary": "### Summary `asn1.fromDer()` bounded its speculative decode of BIT STRING contents by the bytes left in the enclosing structure instead of by the BIT STRING's own length. A BIT STRING whose contents start an indefinite length SEQUENCE made the decoder read all of the following el",
+   "url": "https://github.com/advisories/GHSA-hvfg-x766-5wj9",
+   "published": "2026-12-29T23:34:48.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-6pgf-8pq2-6hv6",
+   "title": "node-forge: Forge: Denial of service via unbounded PBE iteration counts in PKCS#12 and encrypted private keys",
+   "summary": "### Summary `pkcs12.pkcs12FromAsn1()` and `pki.decryptPrivateKeyInfo()` ran key derivation with the iteration count found in the data, with no upper bound. Key derivation is synchronous, so a crafted PKCS#12 file or encrypted private key of a few hundred bytes blocks the process ",
+   "url": "https://github.com/advisories/GHSA-6pgf-8pq2-6hv6",
+   "published": "2026-12-29T23:34:25.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-fmgx-xj44-xhxr",
+   "title": "node-forge: Forge: RSA public-key operations accept keys of any size",
+   "summary": "### Summary RSA public-key operations in node-forge (`verify()` and `encrypt()`) took time that grows with the sizes of the key's public exponent and modulus, with no limit, and the keys often come from untrusted input. `pki.verifyCertificateChain()` checks each certificate's sig",
+   "url": "https://github.com/advisories/GHSA-fmgx-xj44-xhxr",
+   "published": "2026-12-29T23:30:19.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-764j-84wf-2r33",
+   "title": "brotlic-sys: brotlic-sys has out-of-bounds write in bundled brotli C decoder",
+   "summary": "`brotlic-sys` bundles and compiles Google's brotli C library. All releases before 0.2.3 bundle a brotli version affected by CVE-2026-111497, an out-of-bounds write in the decoder's block-switch handling. A crafted brotli stream can corrupt memory, potentially leading to a crash o",
+   "url": "https://github.com/advisories/GHSA-764j-84wf-2r33",
+   "published": "2026-12-29T23:28:34.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": true
+  },
+  {
+   "id": "GHSA-fqv4-87wh-p5jg",
+   "title": "blink-server: blink-server: Agent-authenticated OTLP requests reach the Node.js Brotli decoder (CVE-2026-111497)",
+   "summary": "### Summary This advisory covers blink-server's exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not blink-server. blink-server is affected for two reasons: its Docker images bundle a vulnerabl",
+   "url": "https://github.com/advisories/GHSA-fqv4-87wh-p5jg",
+   "published": "2026-12-29T23:26:50.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/|We dug, we pestered, we published: our favorite scoops of 2026",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "published": "2026-12-29T23:23:56.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "GHSA-jc59-wq3q-r794",
+   "title": "@coder/xum: @coder/xum and mux have nauthenticated request bodies and server responses reach the Node.js Brotli decoder (CVE-2026-111497)",
+   "summary": "### Summary This advisory covers Xum's (formerly Mux) exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not Xum. Xum is affected for two reasons: the `ghcr.io/coder/mux` Docker image and the des",
+   "url": "https://github.com/advisories/GHSA-jc59-wq3q-r794",
+   "published": "2026-12-29T23:23:51.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-gcvg-jpfh-4xm8",
+   "title": "code-server: code-server has unauthenticated remote code execution through the bundled Node.js Brotli decoder (CVE-2026-111497)",
+   "summary": "### Summary This advisory covers code-server's exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not code-server. code-server is affected for two reasons: its standalone releases and Docker imag",
+   "url": "https://github.com/advisories/GHSA-gcvg-jpfh-4xm8",
+   "published": "2026-12-29T23:22:19.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-x524-jrqf-vwq6",
+   "title": "com.aayushatharva.brotli4j:brotli4j: Brotli4j has out-of-bounds write in bundled Brotli decoder (CVE-2026-111497)",
+   "summary": "### Impact Brotli4j bundles its own native build of the Brotli C library. Every release up to and including 1.23.0 ships a decoder from Brotli 1.0.9, 1.1.0 or 1.2.0. All of them contain CVE-2026-111497, an out-of-bounds write in the decoder. A crafted compressed stream can corrup",
+   "url": "https://github.com/advisories/GHSA-x524-jrqf-vwq6",
+   "published": "2026-12-29T23:20:38.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": true
+  },
+  {
+   "id": "GHSA-663w-cv8g-jj2p",
+   "title": "bun: Bun's bundled brotli decoder has an out-of-bounds write (CVE-2026-111497)",
+   "summary": "### Summary Bun bundles Google's brotli library. CVE-2026-111497 is an out-of-bounds write in the brotli decoder. The brotli project states that it permits remote code execution. Bun 1.4.3 and earlier bundle an affected version of brotli, and they decode brotli data from untruste",
+   "url": "https://github.com/advisories/GHSA-663w-cv8g-jj2p",
+   "published": "2026-12-29T23:16:53.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "GHSA-6946-mq52-g438",
    "title": "uproot: Uproot: Code Injection via TStreamerInfo Metadata",
@@ -4269,138 +4401,6 @@
    "category": "companies",
    "kind": "feature",
    "critical": false
-  },
-  {
-   "id": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/|Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
-   "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
-   "summary": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
-   "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
-   "published": "2026-12-16T05:16:27.000Z",
-   "source": "Meta",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/|Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
-   "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
-   "summary": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read latency for frequently access",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
-   "published": "2026-12-16T05:01:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.android.com/blog/posts/notes-from-google-play-2026|Notes from Google Play 2026: Broader reach, smarter tools, lasting growth",
-   "title": "Notes from Google Play 2026: Broader reach, smarter tools, lasting growth",
-   "summary": "Thank you for making 2026 our best year yet. Together, we continued to deliver delightful experiences to over 3 billion users and make Google Play so much more than a store.",
-   "url": "https://developer.android.com/blog/posts/notes-from-google-play-2026",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "Android Developers",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/|Kubernetes v1.38: The Lotus of the Heart",
-   "title": "Kubernetes v1.38: The Lotus of the Heart",
-   "summary": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the stre",
-   "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "Kubernetes",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw|How Deutsche Telekom turns conversation into connection",
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews|How Brex is testing Daybreak to speed up security reviews",
-   "title": "How Brex is testing Daybreak to speed up security reviews",
-   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "CVE-2022-32793",
-   "title": "CVE-2022-32793: Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "os",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2022-26771",
-   "title": "CVE-2022-26771: Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "os",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2024-3157",
-   "title": "CVE-2024-3157: Google Chromium Out-of-Bounds Write Vulnerability",
-   "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "os",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2026-120017",
-   "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-   "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2025-29927",
-   "title": "CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability",
-   "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2026-86934",
-   "title": "CVE-2026-86934: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-   "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
   }
  ]
 }
