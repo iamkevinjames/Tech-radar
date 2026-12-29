@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T21:42:06.754Z",
+ "updatedAt": "2026-12-29T22:13:45.108Z",
  "failed": [],
  "items": [
   {
@@ -55,6 +55,17 @@
    "source": "GitHub Advisories",
    "category": "languages",
    "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/|Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+   "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+   "summary": "Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OUs). This makes it easy to enforce AMI governance at scale through a single confi",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+   "published": "2026-12-29T19:50:00.000Z",
+   "source": "AWS What's New",
+   "category": "cloud",
+   "kind": "feature",
    "critical": false
   },
   {
@@ -4385,17 +4396,6 @@
    "title": "CVE-2026-86934: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
    "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-   "published": "2026-12-16T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2026-58072",
-   "title": "CVE-2026-58072: Veeam Service Provider Console Path Traversal Vulnerability",
-   "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
    "published": "2026-12-16T00:00:00.000Z",
    "source": "CISA KEV",
    "category": "other",
