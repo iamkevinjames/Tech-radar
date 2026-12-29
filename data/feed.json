@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-29T13:42:03.857Z",
+ "updatedAt": "2026-12-29T14:15:50.737Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/|Unauthorized exfiltration from a testing environment",
+   "title": "Unauthorized exfiltration from a testing environment",
+   "summary": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "published": "2026-12-29T14:00:00.000Z",
+   "source": "Google",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/|A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
    "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
@@ -4386,17 +4397,6 @@
    "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
    "published": "2026-12-15T18:00:00.000Z",
-   "source": "Google AI",
-   "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/|How Gemini 4 is helping scientists accelerate their research",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-   "published": "2026-12-15T17:30:00.000Z",
    "source": "Google AI",
    "category": "ai",
    "kind": "feature",
