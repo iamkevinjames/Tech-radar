@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T16:41:25.637Z",
+ "updatedAt": "2026-12-29T17:14:12.915Z",
  "failed": [],
  "items": [
   {
@@ -10,6 +10,17 @@
    "published": "2026-12-29T16:17:00.000Z",
    "source": "TechCrunch",
    "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era|Securing Android's network connections for the quantum era",
+   "title": "Securing Android's network connections for the quantum era",
+   "summary": "We are upgrading Android’s network stack to be quantum-resistant to help protect users against future quantum computing threats.",
+   "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+   "published": "2026-12-29T16:14:07.577Z",
+   "source": "Android Developers",
+   "category": "os",
    "kind": "feature",
    "critical": false
   },
@@ -4385,17 +4396,6 @@
    "title": "iPadOS 27.4 beta (24D5036h)",
    "summary": "View downloadsView release notes",
    "url": "https://developer.apple.com/news/releases/release-20261215e/",
-   "published": "2026-12-15T18:00:00.000Z",
-   "source": "Apple releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20261215d/|macOS 27.4 beta (26D5036g)",
-   "title": "macOS 27.4 beta (26D5036g)",
-   "summary": "View downloadsView release notes",
-   "url": "https://developer.apple.com/news/releases/release-20261215d/",
    "published": "2026-12-15T18:00:00.000Z",
    "source": "Apple releases",
    "category": "os",
