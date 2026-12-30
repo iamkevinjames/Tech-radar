@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-30T11:41:49.044Z",
+ "updatedAt": "2026-12-30T12:19:58.287Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/|Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+   "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+   "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+   "published": "2026-12-30T12:00:04.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "GHSA-fqqw-8w82-9whr",
    "title": "html-minifier: HTML Minifier: Template injection through escaped template delimiters that minification decodes",
@@ -4388,17 +4399,6 @@
    "published": "2026-12-16T17:00:00.000Z",
    "source": "Google",
    "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0|Anthropic SDK v2.22.0",
-   "title": "Anthropic SDK v2.22.0",
-   "summary": "Features api: add IAM user and root user caller types for Amazon Bedrock api: add plugin IDs to organization plugin analytics api: add support for telemetry destinations outside beta api: remove deprecated fields from beta telemetry destinations The beta telemetry destinations re",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
-   "published": "2026-12-16T16:42:17.000Z",
-   "source": "Anthropic SDK",
-   "category": "ai",
    "kind": "feature",
    "critical": false
   }
