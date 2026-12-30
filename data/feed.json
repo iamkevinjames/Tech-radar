@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:41:40.835Z",
+ "updatedAt": "2026-12-30T18:17:11.009Z",
  "failed": [],
  "items": [
   {
@@ -627,6 +627,17 @@
    "source": "GitHub Advisories",
    "category": "languages",
    "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/|Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+   "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+   "summary": "Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored on the desktop. Previously, reaching services such as Amazon S3 or Amazon CloudW",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
+   "published": "2026-12-29T17:10:00.000Z",
+   "source": "AWS What's New",
+   "category": "cloud",
+   "kind": "feature",
    "critical": false
   },
   {
@@ -4389,17 +4400,6 @@
    "source": "Chrome releases",
    "category": "os",
    "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "GHSA-v267-gpq6-pvhv",
-   "title": "vllm: vllm: Oversized images can exhaust server memory and disrupt service",
-   "summary": "## Summary The vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected. ## Details The loader opened images with Pillow and proceeded to normalization and pixel decoding w",
-   "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
-   "published": "2026-12-16T18:30:48.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
    "critical": false
   }
  ]
