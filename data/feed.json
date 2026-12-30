@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-30T18:41:20.926Z",
+ "updatedAt": "2026-12-30T19:13:28.100Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/|Is Kalshi stacked against the little guy?",
+   "title": "Is Kalshi stacked against the little guy?",
+   "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+   "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+   "published": "2026-12-30T18:49:46.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "http://chromereleases.googleblog.com/2026/12/dev-channel-update-for-chromeos_01049179323.html|Dev Channel Update for ChromeOS / ChromeOS Flex",
    "title": "Dev Channel Update for ChromeOS / ChromeOS Flex",
@@ -4375,28 +4386,6 @@
    "summary": "Amazon FSx for OpenZFS is increasing the maximum number of volumes per file system by up to 16x, and user and group quotas per volume by up to 20x, allowing you to run even more workloads on your file systems to simplify administration and optimize costs. Amazon FSx for OpenZFS p",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
    "published": "2026-12-16T19:58:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/chrome-for-android-update_084193630.html|Chrome for Android Update",
-   "title": "Chrome for Android Update",
-   "summary": "Hello Everyone! We've just released Chrome 160 (160.0.8195.60) for Android to a small percentage of users. It'll become available on Google Play over the next few days. You can find more details about early Stable releases here . This release includes stability and performance im",
-   "url": "http://chromereleases.googleblog.com/2026/12/chrome-for-android-update_084193630.html",
-   "published": "2026-12-16T19:12:47.420Z",
-   "source": "Chrome releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/|Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
-   "title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
-   "summary": "Today, Amazon WorkSpaces Applications announced WorkSpaces network optimization, which will help in improving streaming responsiveness and stability for users who are far from the AWS Region where their fleets are hosted. When WorkSpaces network optimization is enabled, users' st",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
-   "published": "2026-12-16T19:00:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
    "kind": "feature",
