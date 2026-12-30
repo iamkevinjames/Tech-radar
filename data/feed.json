@@ -1,7 +1,51 @@
 {
- "updatedAt": "2026-12-30T21:13:52.209Z",
+ "updatedAt": "2026-12-30T21:42:06.142Z",
  "failed": [],
  "items": [
+  {
+   "id": "GHSA-r8xv-p3w3-58q4",
+   "title": "sglang: SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+   "summary": "### Summary SGLang's `/server_info` and deprecated `/get_server_info` endpoints returned sensitive configuration values, including API keys and, when configured, the SSL key-file password. From 0.5.20, the response also included the original launch command, which could contain th",
+   "url": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4",
+   "published": "2026-12-30T21:36:24.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-7r39-x8rp-x2hf",
+   "title": "debug: debug: Remote debugger cookie is not checked for some kinds of clients",
+   "summary": "### Impact When the remote debugger is opened with a connection cookie (`--cookie`, `RUBY_DEBUG_COOKIE`, or the `cookie:` option of `DEBUGGER__.open`), the cookie is not checked for some kinds of clients. Such a client can connect without the cookie and execute arbitrary Ruby cod",
+   "url": "https://github.com/advisories/GHSA-7r39-x8rp-x2hf",
+   "published": "2026-12-30T21:23:36.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": true
+  },
+  {
+   "id": "GHSA-wg5r-4h8f-3w25",
+   "title": "debug: debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+   "summary": "### Impact When the remote debugger is opened with a connection cookie (`--cookie`, `RUBY_DEBUG_COOKIE`, or the `cookie:` option of `DEBUGGER__.open`), a client can connect without knowing the cookie because of an improper check of the greeting message. The connected client gets ",
+   "url": "https://github.com/advisories/GHSA-wg5r-4h8f-3w25",
+   "published": "2026-12-30T21:22:44.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": true
+  },
+  {
+   "id": "GHSA-w7p6-25gg-jppr",
+   "title": "ws: ws: DoS via uncaught TypeError when parsing WebSocket frames",
+   "summary": "### Impact A peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught `TypeError`. ### Proof of concept ```js import http from 'node:http'; import zlib from 'node:zlib'; import { Sender, WebSocketServer } from 'ws'; cons",
+   "url": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
+   "published": "2026-12-30T21:17:40.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "GHSA-rx28-c24h-x234",
    "title": "ws: ws: Memory exhaustion DoS via retained backing buffers",
@@ -4357,50 +4401,6 @@
    "category": "other",
    "kind": "vulnerability",
    "critical": true
-  },
-  {
-   "id": "CVE-2026-154269",
-   "title": "CVE-2026-154269: Drupal Core Missing Authorization Vulnerability",
-   "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that shou",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-   "published": "2026-12-17T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "CVE-2026-133146",
-   "title": "CVE-2026-133146: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-   "published": "2026-12-17T00:00:00.000Z",
-   "source": "CISA KEV",
-   "category": "other",
-   "kind": "vulnerability",
-   "critical": true
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/|AWS Identity and Access Management launches Cross Organization Delegation and Access",
-   "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
-   "summary": "AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manage multiple customer AWS accounts at scale. Previously, providers had to manually",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
-   "published": "2026-12-16T23:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-pq-tls-checks/|AWS Continuum for penetration testing now includes post-quantum TLS checks",
-   "title": "AWS Continuum for penetration testing now includes post-quantum TLS checks",
-   "summary": "AWS Continuum for penetration testing now checks whether the HTTPS endpoints in your web application accept post-quantum key exchange over TLS 1.3. Post-quantum algorithms used for key exchange help protect data in transit from decryption attempts using quantum computers. The che",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-pq-tls-checks/",
-   "published": "2026-12-16T22:37:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
   }
  ]
 }
