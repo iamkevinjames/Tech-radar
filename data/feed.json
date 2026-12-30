@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-30T13:42:22.204Z",
+ "updatedAt": "2026-12-30T14:16:16.035Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0|Node.js 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
+   "title": "Node.js 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
+   "summary": "Notable Changes [ 2b9bf689a1 ] - (SEMVER-MINOR) buffer : add rapidHash and sipHash variants (James M Snell) #68538 [ 32820282aa ] - (SEMVER-MINOR) doc : mark URLPattern stable (James M Snell) #68555 [ acd8569dad ] - (SEMVER-MINOR) lib : add File API support (Aviv Keller) #67277 [",
+   "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
+   "published": "2026-12-30T13:59:28.000Z",
+   "source": "Node.js",
+   "category": "languages",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/|Smart gadget vendors made dumb devices feel smart in 2026",
    "title": "Smart gadget vendors made dumb devices feel smart in 2026",
@@ -4386,17 +4397,6 @@
    "summary": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account ",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
    "published": "2026-12-16T17:13:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/|Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
-   "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
-   "summary": "Starting today, Amazon Relational Database Service (Amazon RDS) for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4, the latest minor released by community MariaDB. We recommend upgrading to the newer minor versions to accept fixes for Common Vulnera",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
-   "published": "2026-12-16T17:00:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
    "kind": "feature",
