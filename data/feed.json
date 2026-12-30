@@ -1,7 +1,51 @@
 {
- "updatedAt": "2026-12-30T20:41:55.305Z",
+ "updatedAt": "2026-12-30T21:13:52.209Z",
  "failed": [],
  "items": [
+  {
+   "id": "GHSA-rx28-c24h-x234",
+   "title": "ws: ws: Memory exhaustion DoS via retained backing buffers",
+   "summary": "### Impact A peer can send an incomplete message in fragments and force the other peer to retain a larger backing buffer for each fragment, of which only a few bytes count toward `maxPayload`, keeping those buffers alive until the message completes or memory is exhausted. ### Pro",
+   "url": "https://github.com/advisories/GHSA-rx28-c24h-x234",
+   "published": "2026-12-30T21:10:48.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/|Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+   "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+   "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+   "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+   "published": "2026-12-30T21:07:58.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "GHSA-2xrw-5p2q-h55j",
+   "title": "js-yaml: js-yaml: Uncontrolled Resource Consumption",
+   "summary": "### Summary Unbounded CPU and memory amplification (quadratic in input size, leading to an uncatchable process crash) when loading a YAML document that uses alias fan-out inside complex (sequence) mapping keys. The key-normalization step stringifies such keys by joining the seque",
+   "url": "https://github.com/advisories/GHSA-2xrw-5p2q-h55j",
+   "published": "2026-12-30T21:02:36.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-g8jf-9mcc-x4f2",
+   "title": "github.com/basecamp/kamal-proxy: kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
+   "summary": "### Impact kamal-proxy is the internet-facing edge proxy for Kamal 2 deployments. Through version 0.10.1, its HTTP and HTTPS listeners (and the optional metrics listener) set no timeouts on client connections. An unauthenticated remote client that stalls while sending request hea",
+   "url": "https://github.com/advisories/GHSA-g8jf-9mcc-x4f2",
+   "published": "2026-12-30T20:57:22.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/|The Trump Administration doesn't have a science policy; it has four",
    "title": "The Trump Administration doesn't have a science policy; it has four",
@@ -4357,39 +4401,6 @@
    "category": "cloud",
    "kind": "feature",
    "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/|Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
-   "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
-   "summary": "Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7i-8TB instanc",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
-   "published": "2026-12-16T22:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/|Amazon Aurora DSQL now supports savepoints",
-   "title": "Amazon Aurora DSQL now supports savepoints",
-   "summary": "Amazon Aurora DSQL now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without restarting the whole transaction. A savepoint marks a point inside a transaction.",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
-   "published": "2026-12-16T21:55:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "GHSA-qc22-rmgc-vg94",
-   "title": "monailabel: MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
-   "summary": "Originally reported by @aws-sec-vdp at https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-cxx7-378q-5622 Solved here (https://github.com/Project-MONAI/MONAILabel/pull/1915) and re-reported to generate CVE in the correct repository. ### Impact The `PUT /datastore/imag",
-   "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
-   "published": "2026-12-16T21:47:55.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": true
   }
  ]
 }
