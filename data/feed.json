@@ -1,7 +1,117 @@
 {
- "updatedAt": "2026-12-29T23:41:27.900Z",
+ "updatedAt": "2026-12-30T00:32:50.835Z",
  "failed": [],
  "items": [
+  {
+   "id": "GHSA-wjh6-3hx9-jchm",
+   "title": "vite-plus: Vite+: Code execution via project registry settings forwarded by npm",
+   "summary": "### Summary When npm launches Vite+ inside a project, it can pass the project's registry settings to Vite+ through environment variables. Vite+ trusted these settings when downloading managed package managers. A malicious repository could therefore redirect a package manager down",
+   "url": "https://github.com/advisories/GHSA-wjh6-3hx9-jchm",
+   "published": "2026-12-30T00:21:53.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-q3h3-j3ww-q67p",
+   "title": "@cubejs-backend/pinot-driver: Cube: SQL Injection in the Pinot, Dremio and JDBC drivers via a specially crafted request",
+   "summary": "### Impact A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments that use Apache Pinot or Dremio as a data source, or that connect to Amazon Athena through the JDBC driver. Depending on the data source and configuration, this may",
+   "url": "https://github.com/advisories/GHSA-q3h3-j3ww-q67p",
+   "published": "2026-12-30T00:21:02.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-2292-gf72-4xc6",
+   "title": "@cubejs-backend/athena-driver: Cube: SQL Injection in the Athena driver via a specially crafted request",
+   "summary": "### Impact A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments that use Amazon Athena as a data source. Depending on the configuration, this may bypass row-level security and disclose data the user is not authorized to access, ",
+   "url": "https://github.com/advisories/GHSA-2292-gf72-4xc6",
+   "published": "2026-12-30T00:18:35.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-8hjf-fpv2-qp3w",
+   "title": "html-minifier: HTML Minifier: Denial of service through quadratic processing time on crafted input",
+   "summary": "### Summary Several regular expressions in HTML Minifier take quadratic time on long runs of whitespace and other characters. Small crafted documents can block the process for seconds, and larger ones for minutes, even with default options. ### Details Doubling the input takes ab",
+   "url": "https://github.com/advisories/GHSA-8hjf-fpv2-qp3w",
+   "published": "2026-12-30T00:08:48.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/|Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "published": "2026-12-30T00:02:26.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "GHSA-ff83-cvp9-h5h3",
+   "title": "vite-plus: Vite+: Repository .npmrc can plant a shared pnpm binary that the global shim and other projects later execute",
+   "summary": "## Summary Since 1.5.1 (#3400, the fix for GHSA-5qr3-w62x-jmwx), a pinned package-manager install is verified and stored in a directory keyed by its pin and, for native managers, its registry origin. An **unpinned** install is still downloaded from whatever registry the current d",
+   "url": "https://github.com/advisories/GHSA-ff83-cvp9-h5h3",
+   "published": "2026-12-30T00:01:01.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-w3fr-4c3g-xhw3",
+   "title": "vite-plus: Vite+: Untrusted repository code execution — `detectPackageMetadata()` unconditionally requires a repository-controlled `.pnp.cjs`",
+   "summary": "### Summary The Vite+ CLI reads package metadata with `detectPackageMetadata()` in `packages/cli/src/utils/package.ts`. When the requested package cannot be resolved from `node_modules`, the function searches upward from the project directory for a `.pnp.cjs` file and then execut",
+   "url": "https://github.com/advisories/GHSA-w3fr-4c3g-xhw3",
+   "published": "2026-12-29T23:58:50.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-9hp4-wvx6-pwcw",
+   "title": "vite-plus: Vite+: Code execution via unverified user-selected package manager download from a repository-named registry",
+   "summary": "## Summary The global `vp` CLI provisions and runs the package manager a project selects through its `packageManager` field. When `vp` resolves and downloads that package manager, it takes the registry from an `.npmrc` inside the project directory. A cloned repository therefore n",
+   "url": "https://github.com/advisories/GHSA-9hp4-wvx6-pwcw",
+   "published": "2026-12-29T23:57:21.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-h9gv-f842-2hfx",
+   "title": "vite-plus: Vite+: Repository-controlled vite-plus package executes during shell completion",
+   "summary": "### Summary Vite+ 1.6.0 dynamically completes task names by launching the project-local `vite-plus` CLI. A repository can commit a minimal `node_modules/vite-plus/package.json` and `node_modules/vite-plus/dist/bin.js`; after a user clones the repository, pressing Tab after `vp ru",
+   "url": "https://github.com/advisories/GHSA-h9gv-f842-2hfx",
+   "published": "2026-12-29T23:54:58.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-p3g4-mcgr-866r",
+   "title": "python-arango: python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`",
+   "summary": "### Vendor advisory **Fixed in python-arango 8.3.4.** Affected: python-arango 7.6.1 through 8.3.3. In 7.6.0 and earlier, `Collection.find` sends the filters to `PUT /_api/simple/by-example` and no AQL is built from the keys, so those versions are not affected. python-arango-async",
+   "url": "https://github.com/advisories/GHSA-p3g4-mcgr-866r",
+   "published": "2026-12-29T23:53:56.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "GHSA-g43v-85q5-vxpx",
    "title": "node-forge: Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain()",
@@ -231,6 +341,17 @@
    "source": "GitHub Advisories",
    "category": "languages",
    "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/|Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+   "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+   "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk per",
+   "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+   "published": "2026-12-29T18:30:00.000Z",
+   "source": "Kubernetes",
+   "category": "cloud",
+   "kind": "feature",
    "critical": false
   },
   {
@@ -4277,127 +4398,6 @@
    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
    "published": "2026-12-16T14:15:02.969Z",
    "source": "Apple Newsroom",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01702610621.html|Chrome Beta for iOS Update",
-   "title": "Chrome Beta for iOS Update",
-   "summary": "Hi everyone! We've just released Chrome Beta 161 (161.0.8219.5) for iOS; it'll become available on App Store in the next few days. You can see a partial list of the changes in the Git log . If you find a new issue, please let us know by filing a bug . Chrome Release Team Google C",
-   "url": "http://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01702610621.html",
-   "published": "2026-12-16T14:13:32.478Z",
-   "source": "Chrome releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/|AWS Security Hub now includes core capabilities at no additional charge",
-   "title": "AWS Security Hub now includes core capabilities at no additional charge",
-   "summary": "AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from the AWS security services you use in one place. Add the Essent",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
-   "published": "2026-12-16T14:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/|Apple Home Collection available starting today",
-   "title": "Apple Home Collection available starting today",
-   "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
-   "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-   "published": "2026-12-16T13:59:05.309Z",
-   "source": "Apple Newsroom",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update_01979352354.html|Chrome Beta for Android Update",
-   "title": "Chrome Beta for Android Update",
-   "summary": "Hi everyone! We've just released Chrome Beta 161 (161.0.8219.7) for Android. It's now available on Google Play . You can see a partial list of the changes in the Git log . For details on new features, check out the Chromium blog , and for details on web platform updates, check he",
-   "url": "http://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update_01979352354.html",
-   "published": "2026-12-16T13:58:32.320Z",
-   "source": "Chrome releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/|Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
-   "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
-   "summary": "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook. The post Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us appeared first on Meta Newsroom .",
-   "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
-   "published": "2026-12-16T13:30:06.000Z",
-   "source": "Meta",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/|Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
-   "title": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
-   "summary": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom .",
-   "url": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
-   "published": "2026-12-16T11:00:12.000Z",
-   "source": "Meta",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/|Tell Your Story With New Muse Image and Video Features",
-   "title": "Tell Your Story With New Muse Image and Video Features",
-   "summary": "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2. The post Tell Your Story With New Muse Image and Video Features appeared first on Meta Newsroom .",
-   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-   "published": "2026-12-16T10:00:38.000Z",
-   "source": "Meta",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/|AWS IAM Identity Center now supports multiple external identity providers",
-   "title": "AWS IAM Identity Center now supports multiple external identity providers",
-   "summary": "AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single IAM Identity Center instance. You can connect SAML 2.0 IdPs, such as Okta, Microsoft Entra ID, or Ping Identity, and each IdP provisions its own users and groups. Your users si",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
-   "published": "2026-12-16T08:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/|Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery",
-   "title": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery",
-   "summary": "Amazon CloudWatch Logs subscription filters can now deliver logs and traces directly to OpenTelemetry Protocol (OTLP) endpoints over HTTP. Subscription filters give you near real-time delivery of log and trace events from CloudWatch to destinations such as Amazon Kinesis Data Str",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/",
-   "published": "2026-12-16T08:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-voicemail-ga/|Amazon Connect Customer now supports voicemail for contact center agents",
-   "title": "Amazon Connect Customer now supports voicemail for contact center agents",
-   "summary": "Amazon Connect Customer now offers voicemail functionality, allowing callers to leave messages for agents when they are unavailable. This feature ensures customer inquiries are captured even when agents cannot immediately respond, improving service levels and reducing abandoned c",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-voicemail-ga/",
-   "published": "2026-12-16T08:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/|Muse is Now in India and Connects People with the Brands they Love and Use Daily",
-   "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
-   "summary": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom .",
-   "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
-   "published": "2026-12-16T05:24:13.000Z",
-   "source": "Meta",
    "category": "companies",
    "kind": "feature",
    "critical": false
