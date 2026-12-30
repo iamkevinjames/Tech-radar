@@ -1,7 +1,51 @@
 {
- "updatedAt": "2026-12-30T00:32:50.835Z",
+ "updatedAt": "2026-12-30T00:51:29.470Z",
  "failed": [],
  "items": [
+  {
+   "id": "GHSA-6jp5-wpxx-g65c",
+   "title": "node-forge: Forge: Denial of service via many signature checks in certificate chain verification",
+   "summary": "### Summary `pki.verifyCertificateChain()` didn't limit the number of signature checks done with keys from an untrusted certificate chain. A chain of 47 certificates (64 KB) with large RSA public exponents blocks the event loop for 10 seconds or more. Checking name constraints wi",
+   "url": "https://github.com/advisories/GHSA-6jp5-wpxx-g65c",
+   "published": "2026-12-30T00:49:31.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-wh4r-fjr5-fj52",
+   "title": "node-forge: Forge: TLS server certificate verification bypass via sessions of other hosts",
+   "summary": "### Summary A `forge.tls` client with a session cache offered a session of any host to a server. No certificate is verified when a session is resumed, so a host that the client had connected to before could impersonate another one. Fixed in node-forge 1.4.6. ### Details If `hands",
+   "url": "https://github.com/advisories/GHSA-wh4r-fjr5-fj52",
+   "published": "2026-12-30T00:46:16.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-7v6x-962f-pq9p",
+   "title": "node-forge: Forge: TLS certificate verification bypass when replies are processed synchronously",
+   "summary": "### Summary When a `forge.tls` connection refused the certificate of its peer, it sent the fatal alert before it was marked as failed. If the application passes the peer's reply to `process()` before its `tlsDataReady` handler returns, a server with an untrusted certificate can i",
+   "url": "https://github.com/advisories/GHSA-7v6x-962f-pq9p",
+   "published": "2026-12-30T00:45:55.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-54mv-5qqw-jjmg",
+   "title": "node-forge: Forge: Denial of service via long host names in X.509 name constraint checks",
+   "summary": "### Summary In node-forge 1.4.5, `pki.verifyCertificateChain()` can block for seconds on a certificate chain with a very long host name, if the chain has a CA certificate with name constraints. The chain doesn't need to be trusted, so an unauthenticated TLS peer can send one. Fix",
+   "url": "https://github.com/advisories/GHSA-54mv-5qqw-jjmg",
+   "published": "2026-12-30T00:45:06.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "GHSA-wjh6-3hx9-jchm",
    "title": "vite-plus: Vite+: Code execution via project registry settings forwarded by npm",
@@ -4355,50 +4399,6 @@
    "published": "2026-12-16T16:30:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud|Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
-   "title": "Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
-   "summary": "You can now use Amazon MSK Replicator in the AWS European Sovereign Cloud (Germany) region to replicate streaming data across Amazon MSK clusters, and from external Apache Kafka clusters, including on-premises, self-managed on AWS, or other cloud providers, to Amazon MSK Standard",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud",
-   "published": "2026-12-16T16:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/|Advancing frontier cyber defense with Gemini Titanium",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "published": "2026-12-16T16:00:00.000Z",
-   "source": "Google AI",
-   "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/|Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
-   "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
-   "summary": "Amazon Elastic Container Service (Amazon ECS) Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon Elastic Block Store (Amazon EBS) data volume attached to each instance. You can give I/O-intensive workloads, such as those that pull large c",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
-   "published": "2026-12-16T15:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/|Micron and Apple expand partnership with American-made memory",
-   "title": "Micron and Apple expand partnership with American-made memory",
-   "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
-   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-   "published": "2026-12-16T14:15:02.969Z",
-   "source": "Apple Newsroom",
-   "category": "companies",
    "kind": "feature",
    "critical": false
   }
