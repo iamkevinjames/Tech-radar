@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-30T15:15:45.432Z",
+ "updatedAt": "2026-12-30T15:41:39.406Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/|How to get the AI pop-ups in your Google Docs to go away",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "published": "2026-12-30T15:27:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/|The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
    "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
@@ -4390,17 +4401,6 @@
    "category": "companies",
    "kind": "feature",
    "critical": false
-  },
-  {
-   "id": "GHSA-p4f5-76q4-ffq7",
-   "title": "vite: Vite: Network-exposed development server permits remote code execution",
-   "summary": "### Summary By sending an HTTP request to the dev server, a arbitrary code execution was possible. ### Impact Only apps that match the following condition are affected: - explicitly exposes the Vite dev server to the network (using `--host` or [`server.host` config option](https:",
-   "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-   "published": "2026-12-16T17:26:37.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": true
   }
  ]
 }
