@@ -1,10 +1,21 @@
 {
- "updatedAt": "2026-12-30T13:14:50.977Z",
+ "updatedAt": "2026-12-30T13:42:22.204Z",
  "failed": [],
  "items": [
   {
    "id": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/|Smart gadget vendors made dumb devices feel smart in 2026",
    "title": "Smart gadget vendors made dumb devices feel smart in 2026",
+   "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+   "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+   "published": "2026-12-30T13:00:27.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/|Customers paid the price for smart gadget companies’ growing pains in 2026",
+   "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
    "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
    "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
    "published": "2026-12-30T13:00:27.000Z",
@@ -4385,17 +4396,6 @@
    "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
    "summary": "Starting today, Amazon Relational Database Service (Amazon RDS) for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4, the latest minor released by community MariaDB. We recommend upgrading to the newer minor versions to accept fixes for Common Vulnera",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
-   "published": "2026-12-16T17:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/|Amazon ElastiCache now supports Valkey 9.2",
-   "title": "Amazon ElastiCache now supports Valkey 9.2",
-   "summary": "Amazon ElastiCache now supports Valkey 9.2, bringing the latest community-driven innovations from the Valkey open source project. Customers use ElastiCache to cache in front of databases and AI applications, and to run latency-sensitive, read-heavy workloads like gaming leaderboa",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
    "published": "2026-12-16T17:00:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
