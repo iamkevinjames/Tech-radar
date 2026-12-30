@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-30T00:51:29.470Z",
+ "updatedAt": "2026-12-30T01:16:08.594Z",
  "failed": [],
  "items": [
+  {
+   "id": "GHSA-fqqw-8w82-9whr",
+   "title": "html-minifier: HTML Minifier: Template injection through escaped template delimiters that minification decodes",
+   "summary": "### Summary HTML Minifier decodes character references as well as CSS and JavaScript escapes. In doing so, it could write template delimiters that the source had escaped, for example `&lt;%` or `\\x3c%` as ` {a}}`, with `removeComments` or `removeEmptyElements`), and whitespace in",
+   "url": "https://github.com/advisories/GHSA-fqqw-8w82-9whr",
+   "published": "2026-12-30T00:52:20.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "GHSA-6jp5-wpxx-g65c",
    "title": "node-forge: Forge: Denial of service via many signature checks in certificate chain verification",
@@ -4388,17 +4399,6 @@
    "published": "2026-12-16T16:42:17.000Z",
    "source": "Anthropic SDK",
    "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/|Amazon RDS simplifies encryption changes and cross-account snapshot restores",
-   "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
-   "summary": "Amazon RDS now supports encrypting an unencrypted DB instance, or changing the AWS KMS key of an encrypted one, when you restore from a DB snapshot, restore to a point in time, or create a read replica. Separately, you can now restore a DB instance directly from an encrypted DB s",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
-   "published": "2026-12-16T16:30:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
    "kind": "feature",
    "critical": false
   }
