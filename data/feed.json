@@ -1,7 +1,29 @@
 {
- "updatedAt": "2026-12-30T19:42:27.425Z",
+ "updatedAt": "2026-12-30T20:15:39.289Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/|The Trump Administration doesn't have a science policy; it has four",
+   "title": "The Trump Administration doesn't have a science policy; it has four",
+   "summary": "The administration's approach to science is even more confused than it needs to be.",
+   "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+   "published": "2026-12-30T20:12:33.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "GHSA-j2f9-w8wh-9ww4",
+   "title": "org.scala-js:scalajs-library_2.13: Scala.js: java.util.UUID.randomUUID() uses an insecure PRNG",
+   "summary": "### Impact Generation of insufficiently random numbers in `java.util.UUID.randomUUID()` allows attackers to predict future generated UUIDs via observation of previously generated UUIDs (observing a single generated UUID may be sufficient). Depending on whether and how particular ",
+   "url": "https://github.com/advisories/GHSA-j2f9-w8wh-9ww4",
+   "published": "2026-12-30T19:45:15.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "GHSA-rc5x-vh5v-473f",
    "title": "wwbn/avideo: AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
@@ -4368,39 +4390,6 @@
    "category": "languages",
    "kind": "vulnerability",
    "critical": true
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/|Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "published": "2026-12-16T20:00:00.000Z",
-   "source": "Google",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/|Balance lead volume and lead quality in your Google Ads campaigns.",
-   "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
-   "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
-   "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
-   "published": "2026-12-16T20:00:00.000Z",
-   "source": "Google",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/|Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
-   "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
-   "summary": "Amazon FSx for OpenZFS is increasing the maximum number of volumes per file system by up to 16x, and user and group quotas per volume by up to 20x, allowing you to run even more workloads on your file systems to simplify administration and optimize costs. Amazon FSx for OpenZFS p",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
-   "published": "2026-12-16T19:58:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
   }
  ]
 }
