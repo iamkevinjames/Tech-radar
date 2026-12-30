@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-30T14:41:44.120Z",
+ "updatedAt": "2026-12-30T15:15:45.432Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/|The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+   "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+   "published": "2026-12-30T15:00:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0|Node.js 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
    "title": "Node.js 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
@@ -4390,17 +4401,6 @@
    "category": "languages",
    "kind": "vulnerability",
    "critical": true
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/|Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
-   "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
-   "summary": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account ",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
-   "published": "2026-12-16T17:13:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
   }
  ]
 }
