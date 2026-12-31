@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-31T18:16:53.568Z",
+ "updatedAt": "2026-12-31T18:41:53.850Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/|The AI graveyard: a running list of projects and startups that didn’t make it",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "published": "2026-12-31T18:30:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/|Elizabeth Holmes heads into 2027 still fighting her conviction",
    "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
@@ -89,6 +100,17 @@
    "category": "languages",
    "kind": "vulnerability",
    "critical": false
+  },
+  {
+   "id": "CVE-2026-160777",
+   "title": "CVE-2026-160777: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as t",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+   "published": "2026-12-31T00:00:00.000Z",
+   "source": "CISA KEV",
+   "category": "other",
+   "kind": "vulnerability",
+   "critical": true
   },
   {
    "id": "GHSA-cpqq-22v3-2wfm",
@@ -4136,17 +4158,6 @@
    "source": "Chrome releases",
    "category": "os",
    "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/|Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
-   "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
-   "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod. Since Kubernetes v1.35, the Workload-A",
-   "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
-   "published": "2026-12-17T18:30:00.000Z",
-   "source": "Kubernetes",
-   "category": "cloud",
-   "kind": "feature",
    "critical": false
   }
  ]
