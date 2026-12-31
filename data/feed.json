@@ -1,7 +1,29 @@
 {
- "updatedAt": "2026-12-31T15:41:47.785Z",
+ "updatedAt": "2026-12-31T16:16:16.023Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/|The next wave of fusion power startups promise to do it cheaper and faster",
+   "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+   "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+   "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+   "published": "2026-12-31T16:10:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/|Nearly 190 new unicorns were minted in 2026 — here they are",
+   "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+   "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+   "published": "2026-12-31T16:00:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/|Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
    "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
@@ -4321,28 +4343,6 @@
    "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
    "published": "2026-12-17T16:30:00.000Z",
    "source": "Docker",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/|Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
-   "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
-   "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price ",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
-   "published": "2026-12-17T16:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/|Amazon WorkSpaces Applications adds storage connector re-authentication",
-   "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
-   "summary": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previously, users who connected via ",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
-   "published": "2026-12-17T16:00:00.000Z",
-   "source": "AWS What's New",
    "category": "cloud",
    "kind": "feature",
    "critical": false
