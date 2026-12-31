@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:13:20.640Z",
+ "updatedAt": "2026-12-31T23:41:36.334Z",
  "failed": [],
  "items": [
   {
@@ -4082,17 +4082,6 @@
    "category": "other",
    "kind": "vulnerability",
    "critical": true
-  },
-  {
-   "id": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/|How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-   "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appea",
-   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-   "published": "2026-12-17T23:34:10.000Z",
-   "source": "GitHub",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
   }
  ]
 }
