@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T21:41:42.068Z",
+ "updatedAt": "2026-12-31T22:14:14.506Z",
  "failed": [],
  "items": [
   {
@@ -4103,17 +4103,6 @@
    "source": "GitHub Advisories",
    "category": "languages",
    "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/|AWS CloudFormation introduces stack alias to simplify stack renaming",
-   "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
-   "summary": "AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times as you need. This gives you the flexibility to align your sta",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
-   "published": "2026-12-17T22:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
    "critical": false
   }
  ]
