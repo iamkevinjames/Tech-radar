@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-31T19:13:02.817Z",
+ "updatedAt": "2026-12-31T19:41:35.401Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/|AI is coming up with math that even experts find strange",
+   "title": "AI is coming up with math that even experts find strange",
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "published": "2026-12-31T19:27:58.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/|The AI graveyard: a running list of projects and startups that didn’t make it",
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -4113,50 +4124,6 @@
    "published": "2026-12-17T20:43:17.000Z",
    "source": "GitHub Advisories",
    "category": "languages",
-   "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01884818848.html|Extended Stable Update for Desktop",
-   "title": "Extended Stable Update for Desktop",
-   "summary": "The Extended Stable channel has been updated to 156.0.8078.159 for Windows and Mac, which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log . Security Fixes Note: Access to bug details and links may be kept restricted until a m",
-   "url": "http://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01884818848.html",
-   "published": "2026-12-17T19:39:45.246Z",
-   "source": "Chrome releases",
-   "category": "os",
-   "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html|Stable Channel Update for Desktop",
-   "title": "Stable Channel Update for Desktop",
-   "summary": "&nbsp; The Stable channel has been updated to 159.0.8154.112/.113 for Windows and Mac and 159.0.8154.112 to Linux which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log Security Fixes and Rewards Note: Access to bug details an",
-   "url": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
-   "published": "2026-12-17T19:38:19.438Z",
-   "source": "Chrome releases",
-   "category": "os",
-   "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "https://www.docker.com/blog/docker-sandboxes-cline/|How to Use Docker Sandboxes with Cline",
-   "title": "How to Use Docker Sandboxes with Cline",
-   "summary": "Run Cline in a sandbox with auto-approve on. Docker Sandboxes keeps its edits in a private Git clone so you can review each commit before it reaches your files.",
-   "url": "https://www.docker.com/blog/docker-sandboxes-cline/",
-   "published": "2026-12-17T19:30:00.000Z",
-   "source": "Docker",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/long-term-support-channel-update-for.html|Long Term Support Channel Update for ChromeOS",
-   "title": "Long Term Support Channel Update for ChromeOS",
-   "summary": "A new LTS-150&nbsp; version 150.0.7871.323 (Platform Version: 16700.74.0), is being rolled out for most ChromeOS devices. &nbsp; This version includes selected security fixes including: 496008447 High CVE-2026-121174 Missing authorization in BackgroundFetch 495903812 Medium CVE-2",
-   "url": "http://chromereleases.googleblog.com/2026/12/long-term-support-channel-update-for.html",
-   "published": "2026-12-17T19:23:17.976Z",
-   "source": "Chrome releases",
-   "category": "os",
    "kind": "vulnerability",
    "critical": false
   }
