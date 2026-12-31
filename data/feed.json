@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T20:41:58.808Z",
+ "updatedAt": "2026-12-31T21:13:10.597Z",
  "failed": [],
  "items": [
   {
@@ -4115,28 +4115,6 @@
    "category": "languages",
    "kind": "vulnerability",
    "critical": true
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/|Amazon Connect expands Answering Machine Detection to all outbound calls",
-   "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
-   "summary": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supported for agent-initiated outbound calling workflows in Amazon C",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
-   "published": "2026-12-17T21:10:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "GHSA-v8x5-rchq-jr47",
-   "title": "fulgur: fulgur denial of service via quadratic style processing",
-   "summary": "`fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that processes input supplied by many tenants. In versions from 0.6.0 up to (but not including) the patched release, resolving the containing block for absolutely-positioned `::before` / `::after` pseudo-elements",
-   "url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47",
-   "published": "2026-12-17T20:43:17.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": false
   }
  ]
 }
