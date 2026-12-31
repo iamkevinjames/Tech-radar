@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T07:41:47.249Z",
+ "updatedAt": "2026-12-31T08:19:06.442Z",
  "failed": [],
  "items": [
   {
@@ -4355,50 +4355,6 @@
    "published": "2026-12-17T14:00:00.000Z",
    "source": "Google AI",
    "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights|Amazon RDS for Db2 now supports CloudWatch Database Insights",
-   "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
-   "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboards for database load, wait events, top SQL, and operating syste",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
-   "published": "2026-12-17T08:09:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/|Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
-   "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
-   "summary": "Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane), Turkish (Burcu), and Catalan (Arl",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
-   "published": "2026-12-17T08:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/|Amazon Connect Customer now supports persisted flow attributes",
-   "title": "Amazon Connect Customer now supports persisted flow attributes",
-   "summary": "Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the same interaction. To learn more about this feature, see the Co",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
-   "published": "2026-12-17T08:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/|AWS Lambda now supports layers with tag-based access control for all layer versions",
-   "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
-   "summary": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions fo",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
-   "published": "2026-12-17T08:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
    "kind": "feature",
    "critical": false
   }
