@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T22:14:14.506Z",
+ "updatedAt": "2026-12-31T22:41:57.076Z",
  "failed": [],
  "items": [
   {
@@ -4092,17 +4092,6 @@
    "source": "AWS What's New",
    "category": "cloud",
    "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "GHSA-w8m6-r35w-9xrq",
-   "title": "baserproject/basercms: baserCMS Admin API SQL injection via unvalidated query conditions",
-   "summary": "## Affected versions - baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05) - Likely affects all 5.x versions ## Vulnerability Description `UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array from user-supplied query parameters and pass",
-   "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
-   "published": "2026-12-17T22:23:37.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
    "critical": false
   }
  ]
