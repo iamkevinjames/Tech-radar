@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T14:42:11.646Z",
+ "updatedAt": "2026-12-31T15:14:14.760Z",
  "failed": [],
  "items": [
   {
@@ -4355,17 +4355,6 @@
    "published": "2026-12-17T15:17:57.000Z",
    "source": "Node.js",
    "category": "languages",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/|Watch the 2026 MLS Cup live on Apple TV",
-   "title": "Watch the 2026 MLS Cup live on Apple TV",
-   "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
-   "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
-   "published": "2026-12-17T14:59:13.771Z",
-   "source": "Apple Newsroom",
-   "category": "companies",
    "kind": "feature",
    "critical": false
   }
