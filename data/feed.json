@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T16:16:16.023Z",
+ "updatedAt": "2026-12-31T16:41:53.611Z",
  "failed": [],
  "items": [
   {
@@ -4333,17 +4333,6 @@
    "published": "2026-12-17T17:00:00.000Z",
    "source": "Google",
    "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/|Docker Sandboxes Now Come with Built-in Inference",
-   "title": "Docker Sandboxes Now Come with Built-in Inference",
-   "summary": "Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage.",
-   "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
-   "published": "2026-12-17T16:30:00.000Z",
-   "source": "Docker",
-   "category": "cloud",
    "kind": "feature",
    "critical": false
   }
