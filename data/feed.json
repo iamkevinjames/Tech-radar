@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T15:14:14.760Z",
+ "updatedAt": "2026-12-31T15:41:47.785Z",
  "failed": [],
  "items": [
   {
@@ -4344,17 +4344,6 @@
    "published": "2026-12-17T16:00:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://github.com/nodejs/node/releases/tag/v26.15.1|Node.js 2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
-   "title": "Node.js 2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
-   "summary": "Commits [ e849f9ed85 ] - benchmark : throw on invalid type in fs and webstorage (Minho Yoo) #66647 [ 89056a33fd ] - buffer : use typed arrays for 64-bit BigInt accessors (Gürgün Dayıoğlu) #67549 [ dc62ea4d7c ] - buffer : share search range logic between indexOf implementations (J",
-   "url": "https://github.com/nodejs/node/releases/tag/v26.15.1",
-   "published": "2026-12-17T15:17:57.000Z",
-   "source": "Node.js",
-   "category": "languages",
    "kind": "feature",
    "critical": false
   }
