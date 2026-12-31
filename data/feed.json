@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T22:41:57.076Z",
+ "updatedAt": "2026-12-31T23:13:20.640Z",
  "failed": [],
  "items": [
   {
@@ -242,6 +242,17 @@
    "source": "GitHub Advisories",
    "category": "languages",
    "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/|Kimi K3.2 Flash now available on Amazon Bedrock",
+   "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+   "summary": "Today, Kimi K3.2 Flash from Moonshot AI is available on Amazon Bedrock, expanding our open weight model portfolio with the security and governance that customers rely on. Customers using Amazon Bedrock can now run high-volume, latency-sensitive use cases such as document processi",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+   "published": "2026-12-30T20:33:00.000Z",
+   "source": "AWS What's New",
+   "category": "cloud",
+   "kind": "feature",
    "critical": false
   },
   {
@@ -4080,17 +4091,6 @@
    "published": "2026-12-17T23:34:10.000Z",
    "source": "GitHub",
    "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/|Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-   "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-   "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS te",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
-   "published": "2026-12-17T22:56:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
    "kind": "feature",
    "critical": false
   }
