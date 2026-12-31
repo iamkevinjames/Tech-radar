@@ -1,7 +1,40 @@
 {
- "updatedAt": "2026-12-30T23:41:27.923Z",
+ "updatedAt": "2026-12-31T00:32:03.949Z",
  "failed": [],
  "items": [
+  {
+   "id": "GHSA-8862-65x6-997w",
+   "title": "ws: ws: DoS via unaborted decompression after payload limit exceeded",
+   "summary": "### Impact When `permessage-deflate` is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, triggering gigabytes of work per frame, holding shared concurrency slots, ",
+   "url": "https://github.com/advisories/GHSA-8862-65x6-997w",
+   "published": "2026-12-31T00:23:09.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-25qv-j4h4-x525",
+   "title": "ws: ws: DoS via event loop blocking when parsing WebSocket frames",
+   "summary": "### Impact The event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack is easier to carry out over TLS because TLS records are decrypted and surfa",
+   "url": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+   "published": "2026-12-31T00:19:33.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
+  {
+   "id": "GHSA-86xc-wrr9-xmmq",
+   "title": "puma: Puma: pumactl does not verify the TLS identity of SSL control servers",
+   "summary": "### Impact An attacker on the network path between `pumactl` and a Puma control server reached over `ssl://` can steal the control token and use it to stop, restart, or inspect Puma. `pumactl` support for `ssl://` control URLs was added in v4.3.0 ([#2052](https://github.com/puma/",
+   "url": "https://github.com/advisories/GHSA-86xc-wrr9-xmmq",
+   "published": "2026-12-31T00:14:48.000Z",
+   "source": "GitHub Advisories",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "GHSA-cpqq-22v3-2wfm",
    "title": "sglang: SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
@@ -4363,39 +4396,6 @@
    "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
    "summary": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions fo",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
-   "published": "2026-12-17T08:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/|AWS Deadline Cloud now supports ComfyUI",
-   "title": "AWS Deadline Cloud now supports ComfyUI",
-   "summary": "AWS Deadline Cloud now supports ComfyUI with a new submitter that lets you send ComfyUI workflows to Deadline Cloud as render jobs. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/",
-   "published": "2026-12-17T08:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/|Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
-   "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
-   "summary": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run workloads on the plan's reserved GPU capacity without buyin",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
-   "published": "2026-12-17T08:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/|Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
-   "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
-   "summary": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference endpoints and SageMaker Studio apps, on the same plan's reserved capacity. This m",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
    "published": "2026-12-17T08:00:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
