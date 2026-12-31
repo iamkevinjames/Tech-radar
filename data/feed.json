@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T17:13:50.401Z",
+ "updatedAt": "2026-12-31T17:41:42.492Z",
  "failed": [],
  "items": [
   {
@@ -4179,17 +4179,6 @@
    "published": "2026-12-17T18:00:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0|Node.js 2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
-   "title": "Node.js 2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
-   "summary": "Notable Changes [ 192428e58a ] - crypto : update root certificates to NSS 3.134 (Node.js GitHub Bot) #68239 [ 20ab07c2c6 ] - doc : add inoway46 to collaborators (Yuya Inoue) #68280 [ 749324307d ] - (SEMVER-MINOR) permission : propagate drops to default workers (Paolo Insogna) #68",
-   "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
-   "published": "2026-12-17T17:28:51.000Z",
-   "source": "Node.js",
-   "category": "languages",
    "kind": "feature",
    "critical": false
   }
