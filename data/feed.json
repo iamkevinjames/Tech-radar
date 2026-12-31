@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-31T17:41:42.492Z",
+ "updatedAt": "2026-12-31T18:16:53.568Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/|Elizabeth Holmes heads into 2027 still fighting her conviction",
+   "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+   "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+   "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+   "published": "2026-12-31T18:13:23.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/|The next wave of fusion power startups promise to do it cheaper and faster",
    "title": "The next wave of fusion power startups promise to do it cheaper and faster",
@@ -4134,50 +4145,6 @@
    "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
    "published": "2026-12-17T18:30:00.000Z",
    "source": "Kubernetes",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/|Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
-   "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
-   "summary": "Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view traces and flow logs alongside transcripts, evaluations, and conv",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
-   "published": "2026-12-17T18:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/|Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
-   "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
-   "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regu",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
-   "published": "2026-12-17T18:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/|Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-   "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-   "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage ",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
-   "published": "2026-12-17T18:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/|Amazon CloudWatch now supports AWS Config configuration items",
-   "title": "Amazon CloudWatch now supports AWS Config configuration items",
-   "summary": "Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni . AWS Config records a CI each time a resource changes, giving secu",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
-   "published": "2026-12-17T18:00:00.000Z",
-   "source": "AWS What's New",
    "category": "cloud",
    "kind": "feature",
    "critical": false
