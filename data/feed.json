@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T21:13:10.597Z",
+ "updatedAt": "2026-12-31T21:41:42.068Z",
  "failed": [],
  "items": [
   {
@@ -49,6 +49,17 @@
   {
    "id": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/|The next wave of fusion power startups promise to do it cheaper and faster",
    "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+   "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+   "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+   "published": "2026-12-31T16:10:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/|The next wave of fusion power startups promises to do it cheaper and faster",
+   "title": "The next wave of fusion power startups promises to do it cheaper and faster",
    "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
    "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
    "published": "2026-12-31T16:10:00.000Z",
@@ -4104,17 +4115,6 @@
    "category": "cloud",
    "kind": "feature",
    "critical": false
-  },
-  {
-   "id": "GHSA-x786-6gw9-p85p",
-   "title": "node: Node.js: V8's JSON parser has a use-after-free",
-   "summary": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from severa",
-   "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
-   "published": "2026-12-17T21:34:47.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": true
   }
  ]
 }
