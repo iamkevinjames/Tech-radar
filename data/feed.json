@@ -1,7 +1,84 @@
 {
- "updatedAt": "2027-01-01T09:39:42.401Z",
+ "updatedAt": "2027-01-01T18:08:06.120Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/|How to regain control of your feed if you’re sticking with social media",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "published": "2027-01-01T18:00:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/|Bacterial debris can reset cells' internal clocks",
+   "title": "Bacterial debris can reset cells' internal clocks",
+   "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+   "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+   "published": "2027-01-01T17:01:02.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/|SPACs are back, and robot makers are lining up to use them",
+   "title": "SPACs are back, and robot makers are lining up to use them",
+   "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+   "published": "2027-01-01T17:00:00.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/|Meet the NSA's top secret hidden figures: the Queens of Code",
+   "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+   "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+   "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+   "published": "2027-01-01T16:21:15.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/|Disney rings in the new year with full trailer for Ahsoka S2",
+   "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+   "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+   "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+   "published": "2027-01-01T14:11:07.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/|Strange prehistoric squid was the chunkiest of its kind",
+   "title": "Strange prehistoric squid was the chunkiest of its kind",
+   "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+   "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+   "published": "2027-01-01T13:00:00.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/|Physical AI’s big year came with warning signs of a possible slowdown",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "published": "2027-01-01T12:00:59.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/|The government squeezes in one more startup stake before 2027",
    "title": "The government squeezes in one more startup stake before 2027",
@@ -3651,160 +3728,6 @@
    "published": "2026-12-18T18:30:00.000Z",
    "source": "Kubernetes",
    "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/|Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
-   "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
-   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 insta",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
-   "published": "2026-12-18T18:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/|Amazon EC2 G7 instances now available in additional Regions",
-   "title": "Amazon EC2 G7 instances now available in additional Regions",
-   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and u",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
-   "published": "2026-12-18T18:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "GHSA-w2xj-4v44-6rqr",
-   "title": "getplumber/plumber: plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
-   "summary": "### Overview Plumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two separate flaws let a crafted repository act ",
-   "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr",
-   "published": "2026-12-18T17:58:43.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "GHSA-5948-5q78-cvg6",
-   "title": "pretalx: pretalx: Stored Cross-Site Scripting in Organiser Backend",
-   "summary": "## Summary Several stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack: ### Class A: submitter to organiser A proposal submitter (an unprivilege",
-   "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
-   "published": "2026-12-18T17:39:45.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/|AWS Lambda durable functions now supports stopping executions in bulk",
-   "title": "AWS Lambda durable functions now supports stopping executions in bulk",
-   "summary": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a single API request, simplifying operations when running at scale ",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
-   "published": "2026-12-18T17:37:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/|AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
-   "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
-   "summary": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memory. Larger workers can help im",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
-   "published": "2026-12-18T17:15:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/|What we shipped on Docker Hub in 2026",
-   "title": "What we shipped on Docker Hub in 2026",
-   "summary": "Docker Hub is the world's largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running production environments from their own registries. In 2026, coding agents got really goo",
-   "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
-   "published": "2026-12-18T17:00:00.000Z",
-   "source": "Docker",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update_0214075180.html|Chrome Dev for Desktop Update",
-   "title": "Chrome Dev for Desktop Update",
-   "summary": "The Dev channel has been updated to 162.0.8222.0 for Windows, Mac and Linux. A partial list of changes is available in the Git log . Interested in switching release channels? Find out how . If you find a new issue, please let us know by filing a bug . The community help forum is ",
-   "url": "http://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update_0214075180.html",
-   "published": "2026-12-18T16:58:32.345Z",
-   "source": "Chrome releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback|Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
-   "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
-   "summary": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regardless of which region serves your traffic. For example, an end ",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
-   "published": "2026-12-18T16:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/|Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "published": "2026-12-18T16:00:00.000Z",
-   "source": "Google AI",
-   "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/|Introducing Gemini Helium",
-   "title": "Introducing Gemini Helium",
-   "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "published": "2026-12-18T16:00:00.000Z",
-   "source": "Google",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/|Adding custom CodeQL queries to Code Scanning",
-   "title": "Adding custom CodeQL queries to Code Scanning",
-   "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
-   "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-   "published": "2026-12-18T16:00:00.000Z",
-   "source": "GitHub",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_0422599747.html|Chrome Dev for Android Update",
-   "title": "Chrome Dev for Android Update",
-   "summary": "Hi everyone! We've just released Chrome Dev 162 (162.0.8222.0) for Android. It's now available on Google Play . You can see a partial list of the changes in the Git log . For details on new features, check out the Chromium blog , and for details on web platform updates, check her",
-   "url": "http://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_0422599747.html",
-   "published": "2026-12-18T14:13:32.110Z",
-   "source": "Chrome releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://openai.com/index/human-oversight-of-ai-research|Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "published": "2026-12-18T11:30:00.000Z",
-   "source": "OpenAI",
-   "category": "ai",
    "kind": "feature",
    "critical": false
   }
