@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T01:16:15.223Z",
+ "updatedAt": "2027-01-01T01:42:35.488Z",
  "failed": [],
  "items": [
   {
@@ -3937,17 +3937,6 @@
    "published": "2026-12-18T04:15:00.000Z",
    "source": "AWS What's New",
    "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html|Chrome for Android Update",
-   "title": "Chrome for Android Update",
-   "summary": "Hi, everyone! We've just released Chrome 159 (159.0.8154.112) for Android. It'll become available on Google Play over the next few days. This release includes stability and performance improvements. You can see a full list of the changes in the Git log . If you find a new issue, ",
-   "url": "http://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html",
-   "published": "2026-12-18T01:40:52.958Z",
-   "source": "Chrome releases",
-   "category": "os",
    "kind": "feature",
    "critical": false
   }
