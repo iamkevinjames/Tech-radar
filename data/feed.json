@@ -1,7 +1,18 @@
 {
- "updatedAt": "2027-01-01T18:08:06.120Z",
+ "updatedAt": "2027-01-02T00:06:25.458Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/|Exotic quantum vortexes can be modeled with soap bubbles",
+   "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+   "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+   "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+   "published": "2027-01-01T19:01:50.000Z",
+   "source": "Ars Technica",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
   {
    "id": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/|How to regain control of your feed if you’re sticking with social media",
    "title": "How to regain control of your feed if you’re sticking with social media",
@@ -3619,116 +3630,6 @@
    "source": "OpenAI",
    "category": "ai",
    "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "GHSA-r86g-382c-jjp2",
-   "title": "terriajs-server: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
-   "summary": "The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces. ### Details The current blacklist includes common private ranges but omits several important blocks. #### Miss",
-   "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
-   "published": "2026-12-18T23:13:21.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/|AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-   "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-   "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the ",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
-   "published": "2026-12-18T22:43:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-payment-cryptography-asia/|AWS Payment Cryptography now available in Asia Pacific (New Zealand)",
-   "title": "AWS Payment Cryptography now available in Asia Pacific (New Zealand)",
-   "summary": "AWS Payment Cryptography is now available in the Asia Pacific (New Zealand) Region, expanding the service's global footprint. Customers with latency-sensitive payment applications can now build, deploy, or migrate workloads in New Zealand without relying on cross-region support. ",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-payment-cryptography-asia/",
-   "published": "2026-12-18T21:00:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html|Stable Channel Update for ChromeOS / ChromeOS Flex",
-   "title": "Stable Channel Update for ChromeOS / ChromeOS Flex",
-   "summary": "The Stable channel is being updated to OS version 16868.42.0 (Browser version 158.0.8127.138) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a bug Visit our ChromeOS communities General: Chromebook Help Community Beta Specifi",
-   "url": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html",
-   "published": "2026-12-18T20:33:17.542Z",
-   "source": "Chrome releases",
-   "category": "os",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/|Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-   "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-   "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and",
-   "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
-   "published": "2026-12-18T20:00:47.000Z",
-   "source": "Meta",
-   "category": "companies",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/|Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
-   "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
-   "summary": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one strongly consistent database. Until now, a multi-Region clust",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
-   "published": "2026-12-18T19:32:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/|Amazon Aurora DSQL now supports PostgreSQL triggers",
-   "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
-   "summary": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF tr",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
-   "published": "2026-12-18T19:23:00.000Z",
-   "source": "AWS What's New",
-   "category": "cloud",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "GHSA-m257-f4fp-gr9f",
-   "title": "io.github.ndsev:zserio-runtime: zserio-runtime: Denial of service via unchecked variable-size array preallocation",
-   "summary": "## Summary The fix for GHSA-cwq5-8pvq-j65j shipped in zserio-runtime 2.18.1 is incomplete. The new bounds check in `Array.read()` is gated on `arrayTraits.isBitSizeOfConstant()`, which returns `false` for variable-size element types including strings and complex structs. For thos",
-   "url": "https://github.com/advisories/GHSA-m257-f4fp-gr9f",
-   "published": "2026-12-18T19:21:17.000Z",
-   "source": "GitHub Advisories",
-   "category": "languages",
-   "kind": "vulnerability",
-   "critical": false
-  },
-  {
-   "id": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0|Anthropic SDK v2.23.0",
-   "title": "Anthropic SDK v2.23.0",
-   "summary": "Features api: add Claude Science to the product filter of the usage and cost reports api: add connector file upload and download counts to user analytics api: add each user's tagged request count to the analytics users report api: add images in MCP tool results Send mcp-client-20",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
-   "published": "2026-12-18T18:43:12.000Z",
-   "source": "Anthropic SDK",
-   "category": "ai",
-   "kind": "feature",
-   "critical": false
-  },
-  {
-   "id": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/|Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
-   "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
-   "summary": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requ",
-   "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
-   "published": "2026-12-18T18:30:00.000Z",
-   "source": "Kubernetes",
-   "category": "cloud",
-   "kind": "feature",
    "critical": false
   }
  ]
