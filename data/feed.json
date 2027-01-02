@@ -1,7 +1,40 @@
 {
- "updatedAt": "2027-01-02T13:33:57.804Z",
+ "updatedAt": "2027-01-02T19:07:46.111Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/|Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+   "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+   "summary": "Asha Sharma is still bullish on AI.",
+   "url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+   "published": "2027-01-02T18:53:25.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/|A bad week for Anthropic and privacy",
+   "title": "A bad week for Anthropic and privacy",
+   "summary": "Oops.",
+   "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+   "published": "2027-01-02T18:12:30.000Z",
+   "source": "TechCrunch",
+   "category": "companies",
+   "kind": "feature",
+   "critical": false
+  },
+  {
+   "id": "https://blog.python.org/2027/01/psrt-in-2026/|CPython security vulnerability reports in 2026",
+   "title": "CPython security vulnerability reports in 2026",
+   "summary": "A look back at the Python Security Response Team's 2026 in numbers, what changed over the course of the year, and what it might mean for 2027...",
+   "url": "https://blog.python.org/2027/01/psrt-in-2026/",
+   "published": "2027-01-02T00:00:00.000Z",
+   "source": "Python",
+   "category": "languages",
+   "kind": "vulnerability",
+   "critical": false
+  },
   {
    "id": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/|Exotic quantum vortexes can be modeled with soap bubbles",
    "title": "Exotic quantum vortexes can be modeled with soap bubbles",
